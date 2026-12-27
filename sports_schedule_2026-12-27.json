@@ -1,0 +1,937 @@
+{
+  "date": "2026-12-27",
+  "events": [
+    {
+      "title": "Coventry City vs Chelsea FC",
+      "time": "15:00",
+      "iso_time": "",
+      "sport": "Fußball",
+      "sport_slug": "fussball",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/ma12153631/coventry-city_chelsea-fc/info",
+      "slug": "coventry-city-vs-chelsea-fc",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "Manchester United vs Nottingham Forest",
+      "time": "17:30",
+      "iso_time": "",
+      "sport": "Fußball",
+      "sport_slug": "fussball",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/ma12153649/manchester-united_nottingham-forest/info",
+      "slug": "manchester-united-vs-nottingham-forest",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "Crystal Palace vs Arsenal FC",
+      "time": "20:00",
+      "iso_time": "",
+      "sport": "Fußball",
+      "sport_slug": "fussball",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/ma12153634/crystal-palace_arsenal-fc/info",
+      "slug": "crystal-palace-vs-arsenal-fc",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "TuS Metzingen vs VfL Oldenburg",
+      "time": "14:30",
+      "iso_time": "",
+      "sport": "Handball",
+      "sport_slug": "handball",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/handball/deutschland-hbf-frauen/ma12338113/tus-metzingen_vfl-oldenburg/info",
+      "slug": "tus-metzingen-vs-vfl-oldenburg",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "Hamburg Towers vs ALBA BERLIN",
+      "time": "15:00",
+      "iso_time": "",
+      "sport": "Basketball",
+      "sport_slug": "basketball",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/basketball/deutschland-bbl/ma12415999/hamburg-towers_alba-berlin/info",
+      "slug": "hamburg-towers-vs-alba-berlin",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "Science City Jena vs EWE Baskets Oldenburg",
+      "time": "16:30",
+      "iso_time": "",
+      "sport": "Basketball",
+      "sport_slug": "basketball",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/basketball/deutschland-bbl/ma12416002/science-city-jena_ewe-baskets-oldenburg/info",
+      "slug": "science-city-jena-vs-ewe-baskets-oldenburg",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "Bamberg Baskets vs Fitness First Würzburg Baskets",
+      "time": "18:00",
+      "iso_time": "",
+      "sport": "Basketball",
+      "sport_slug": "basketball",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/basketball/deutschland-bbl/ma12416005/bamberg-baskets_fitness-first-wuerzburg-baskets/info",
+      "slug": "bamberg-baskets-vs-fitness-first-wurzburg-baskets",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "Augsburger Panther vs Nürnberg Ice Tigers",
+      "time": "14:00",
+      "iso_time": "",
+      "sport": "Eishockey",
+      "sport_slug": "eishockey",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/eishockey/deutschland-del/ma12189961/augsburger-panther_nuernberg-ice-tigers/info",
+      "slug": "augsburger-panther-vs-nurnberg-ice-tigers",
+      "subtitle": "",
+      "related_events": [
+        {
+          "title": "Grizzlys Wolfsburg vs Eisbären Berlin",
+          "time": "14:00",
+          "sender": "Sportschau Live",
+          "slug": "grizzlys-wolfsburg-vs-eisbaren-berlin"
+        }
+      ]
+    },
+    {
+      "title": "Grizzlys Wolfsburg vs Eisbären Berlin",
+      "time": "14:00",
+      "iso_time": "",
+      "sport": "Eishockey",
+      "sport_slug": "eishockey",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/eishockey/deutschland-del/ma12189964/grizzlys-wolfsburg_eisbaeren-berlin/info",
+      "slug": "grizzlys-wolfsburg-vs-eisbaren-berlin",
+      "subtitle": "",
+      "related_events": [
+        {
+          "title": "Augsburger Panther vs Nürnberg Ice Tigers",
+          "time": "14:00",
+          "sender": "Sportschau Live",
+          "slug": "augsburger-panther-vs-nurnberg-ice-tigers"
+        }
+      ]
+    },
+    {
+      "title": "Fischtown Pinguins vs Iserlohn Roosters",
+      "time": "16:30",
+      "iso_time": "",
+      "sport": "Eishockey",
+      "sport_slug": "eishockey",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/eishockey/deutschland-del/ma12189967/fischtown-pinguins_iserlohn-roosters/info",
+      "slug": "fischtown-pinguins-vs-iserlohn-roosters",
+      "subtitle": "",
+      "related_events": [
+        {
+          "title": "ERC Ingolstadt vs EHC München",
+          "time": "16:30",
+          "sender": "Sportschau Live",
+          "slug": "erc-ingolstadt-vs-ehc-munchen"
+        },
+        {
+          "title": "Straubing Tigers vs Krefeld Pinguine",
+          "time": "16:30",
+          "sender": "Sportschau Live",
+          "slug": "straubing-tigers-vs-krefeld-pinguine"
+        }
+      ]
+    },
+    {
+      "title": "ERC Ingolstadt vs EHC München",
+      "time": "16:30",
+      "iso_time": "",
+      "sport": "Eishockey",
+      "sport_slug": "eishockey",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/eishockey/deutschland-del/ma12189970/erc-ingolstadt_ehc-muenchen/info",
+      "slug": "erc-ingolstadt-vs-ehc-munchen",
+      "subtitle": "",
+      "related_events": [
+        {
+          "title": "Fischtown Pinguins vs Iserlohn Roosters",
+          "time": "16:30",
+          "sender": "Sportschau Live",
+          "slug": "fischtown-pinguins-vs-iserlohn-roosters"
+        },
+        {
+          "title": "Straubing Tigers vs Krefeld Pinguine",
+          "time": "16:30",
+          "sender": "Sportschau Live",
+          "slug": "straubing-tigers-vs-krefeld-pinguine"
+        }
+      ]
+    },
+    {
+      "title": "Straubing Tigers vs Krefeld Pinguine",
+      "time": "16:30",
+      "iso_time": "",
+      "sport": "Eishockey",
+      "sport_slug": "eishockey",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/eishockey/deutschland-del/ma12189973/straubing-tigers_krefeld-pinguine/info",
+      "slug": "straubing-tigers-vs-krefeld-pinguine",
+      "subtitle": "",
+      "related_events": [
+        {
+          "title": "Fischtown Pinguins vs Iserlohn Roosters",
+          "time": "16:30",
+          "sender": "Sportschau Live",
+          "slug": "fischtown-pinguins-vs-iserlohn-roosters"
+        },
+        {
+          "title": "ERC Ingolstadt vs EHC München",
+          "time": "16:30",
+          "sender": "Sportschau Live",
+          "slug": "erc-ingolstadt-vs-ehc-munchen"
+        }
+      ]
+    },
+    {
+      "title": "Löwen Frankfurt vs Kölner Haie",
+      "time": "19:00",
+      "iso_time": "",
+      "sport": "Eishockey",
+      "sport_slug": "eishockey",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/eishockey/deutschland-del/ma12189976/loewen-frankfurt_koelner-haie/info",
+      "slug": "lowen-frankfurt-vs-kolner-haie",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "RSC Anderlecht vs Sint-Truidense VV",
+      "time": "13:30",
+      "iso_time": "",
+      "sport": "Fußball",
+      "sport_slug": "fussball",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/fussball/belgien-eerste-klasse/ma12152254/rsc-anderlecht_sint-truidense-vv/info",
+      "slug": "rsc-anderlecht-vs-sint-truidense-vv",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "KRC Genk vs Lommel SK",
+      "time": "16:00",
+      "iso_time": "",
+      "sport": "Fußball",
+      "sport_slug": "fussball",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/fussball/belgien-eerste-klasse/ma12152239/krc-genk_lommel-sk/info",
+      "slug": "krc-genk-vs-lommel-sk",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "KAA Gent vs Royal Antwerp FC",
+      "time": "18:30",
+      "iso_time": "",
+      "sport": "Fußball",
+      "sport_slug": "fussball",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/fussball/belgien-eerste-klasse/ma12152236/kaa-gent_royal-antwerp-fc/info",
+      "slug": "kaa-gent-vs-royal-antwerp-fc",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "KV Mechelen vs SV Zulte Waregem",
+      "time": "19:15",
+      "iso_time": "",
+      "sport": "Fußball",
+      "sport_slug": "fussball",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/fussball/belgien-eerste-klasse/ma12152245/kv-mechelen_sv-zulte-waregem/info",
+      "slug": "kv-mechelen-vs-sv-zulte-waregem",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "CD Santa Clara vs Estrela Amadora",
+      "time": "16:30",
+      "iso_time": "",
+      "sport": "Fußball",
+      "sport_slug": "fussball",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/fussball/portugal-primeira-liga/ma12223966/cd-santa-clara_estrela-amadora/info",
+      "slug": "cd-santa-clara-vs-estrela-amadora",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "Brooklyn Nets vs New Orleans Pelicans",
+      "time": "00:00",
+      "iso_time": "",
+      "sport": "Basketball",
+      "sport_slug": "basketball",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/basketball/usa-nba/ma12456290/brooklyn-nets_new-orleans-pelicans/info",
+      "slug": "brooklyn-nets-vs-new-orleans-pelicans",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "Orlando Magic vs Toronto Raptors",
+      "time": "01:00",
+      "iso_time": "",
+      "sport": "Basketball",
+      "sport_slug": "basketball",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/basketball/usa-nba/ma12458543/orlando-magic_toronto-raptors/info",
+      "slug": "orlando-magic-vs-toronto-raptors",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "Chicago Bulls vs Detroit Pistons",
+      "time": "02:00",
+      "iso_time": "",
+      "sport": "Basketball",
+      "sport_slug": "basketball",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/basketball/usa-nba/ma12456293/chicago-bulls_detroit-pistons/info",
+      "slug": "chicago-bulls-vs-detroit-pistons",
+      "subtitle": "",
+      "related_events": [
+        {
+          "title": "Dallas Mavericks vs Phoenix Suns",
+          "time": "02:00",
+          "sender": "Sportschau Live",
+          "slug": "dallas-mavericks-vs-phoenix-suns"
+        }
+      ]
+    },
+    {
+      "title": "Dallas Mavericks vs Phoenix Suns",
+      "time": "02:00",
+      "iso_time": "",
+      "sport": "Basketball",
+      "sport_slug": "basketball",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/basketball/usa-nba/ma12456296/dallas-mavericks_phoenix-suns/info",
+      "slug": "dallas-mavericks-vs-phoenix-suns",
+      "subtitle": "",
+      "related_events": [
+        {
+          "title": "Chicago Bulls vs Detroit Pistons",
+          "time": "02:00",
+          "sender": "Sportschau Live",
+          "slug": "chicago-bulls-vs-detroit-pistons"
+        }
+      ]
+    },
+    {
+      "title": "Los Angeles Clippers vs Memphis Grizzlies",
+      "time": "04:30",
+      "iso_time": "",
+      "sport": "Basketball",
+      "sport_slug": "basketball",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/basketball/usa-nba/ma12456299/los-angeles-clippers_memphis-grizzlies/info",
+      "slug": "los-angeles-clippers-vs-memphis-grizzlies",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "Houston Rockets vs Oklahoma City Thunder",
+      "time": "21:30",
+      "iso_time": "",
+      "sport": "Basketball",
+      "sport_slug": "basketball",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/basketball/usa-nba/ma12456302/houston-rockets_oklahoma-city-thunder/info",
+      "slug": "houston-rockets-vs-oklahoma-city-thunder",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "Minnesota Vikings vs Washington Commanders",
+      "time": "02:00",
+      "iso_time": "",
+      "sport": "American Football",
+      "sport_slug": "american-football",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/football/usa-nfl/ma12087878/minnesota-vikings_washington-commanders/info",
+      "slug": "minnesota-vikings-vs-washington-commanders",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "Baltimore Ravens vs Cleveland Browns",
+      "time": "19:00",
+      "iso_time": "",
+      "sport": "American Football",
+      "sport_slug": "american-football",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/football/usa-nfl/ma12087803/baltimore-ravens_cleveland-browns/info",
+      "slug": "baltimore-ravens-vs-cleveland-browns",
+      "subtitle": "",
+      "related_events": [
+        {
+          "title": "New York Jets vs New England Patriots",
+          "time": "19:00",
+          "sender": "Sportschau Live",
+          "slug": "new-york-jets-vs-new-england-patriots"
+        },
+        {
+          "title": "Pittsburgh Steelers vs Carolina Panthers",
+          "time": "19:00",
+          "sender": "Sportschau Live",
+          "slug": "pittsburgh-steelers-vs-carolina-panthers"
+        },
+        {
+          "title": "Miami Dolphins vs Los Angeles Chargers",
+          "time": "19:00",
+          "sender": "Sportschau Live",
+          "slug": "miami-dolphins-vs-los-angeles-chargers"
+        }
+      ]
+    },
+    {
+      "title": "New York Jets vs New England Patriots",
+      "time": "19:00",
+      "iso_time": "",
+      "sport": "American Football",
+      "sport_slug": "american-football",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/football/usa-nfl/ma12087824/new-york-jets_new-england-patriots/info",
+      "slug": "new-york-jets-vs-new-england-patriots",
+      "subtitle": "",
+      "related_events": [
+        {
+          "title": "Baltimore Ravens vs Cleveland Browns",
+          "time": "19:00",
+          "sender": "Sportschau Live",
+          "slug": "baltimore-ravens-vs-cleveland-browns"
+        },
+        {
+          "title": "Pittsburgh Steelers vs Carolina Panthers",
+          "time": "19:00",
+          "sender": "Sportschau Live",
+          "slug": "pittsburgh-steelers-vs-carolina-panthers"
+        },
+        {
+          "title": "Miami Dolphins vs Los Angeles Chargers",
+          "time": "19:00",
+          "sender": "Sportschau Live",
+          "slug": "miami-dolphins-vs-los-angeles-chargers"
+        }
+      ]
+    },
+    {
+      "title": "Pittsburgh Steelers vs Carolina Panthers",
+      "time": "19:00",
+      "iso_time": "",
+      "sport": "American Football",
+      "sport_slug": "american-football",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/football/usa-nfl/ma12087881/pittsburgh-steelers_carolina-panthers/info",
+      "slug": "pittsburgh-steelers-vs-carolina-panthers",
+      "subtitle": "",
+      "related_events": [
+        {
+          "title": "Baltimore Ravens vs Cleveland Browns",
+          "time": "19:00",
+          "sender": "Sportschau Live",
+          "slug": "baltimore-ravens-vs-cleveland-browns"
+        },
+        {
+          "title": "New York Jets vs New England Patriots",
+          "time": "19:00",
+          "sender": "Sportschau Live",
+          "slug": "new-york-jets-vs-new-england-patriots"
+        },
+        {
+          "title": "Miami Dolphins vs Los Angeles Chargers",
+          "time": "19:00",
+          "sender": "Sportschau Live",
+          "slug": "miami-dolphins-vs-los-angeles-chargers"
+        }
+      ]
+    },
+    {
+      "title": "Miami Dolphins vs Los Angeles Chargers",
+      "time": "19:00",
+      "iso_time": "",
+      "sport": "American Football",
+      "sport_slug": "american-football",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/football/usa-nfl/ma12087812/miami-dolphins_los-angeles-chargers/info",
+      "slug": "miami-dolphins-vs-los-angeles-chargers",
+      "subtitle": "",
+      "related_events": [
+        {
+          "title": "Baltimore Ravens vs Cleveland Browns",
+          "time": "19:00",
+          "sender": "Sportschau Live",
+          "slug": "baltimore-ravens-vs-cleveland-browns"
+        },
+        {
+          "title": "New York Jets vs New England Patriots",
+          "time": "19:00",
+          "sender": "Sportschau Live",
+          "slug": "new-york-jets-vs-new-england-patriots"
+        },
+        {
+          "title": "Pittsburgh Steelers vs Carolina Panthers",
+          "time": "19:00",
+          "sender": "Sportschau Live",
+          "slug": "pittsburgh-steelers-vs-carolina-panthers"
+        }
+      ]
+    },
+    {
+      "title": "New Orleans Saints vs Arizona Cardinals",
+      "time": "19:00",
+      "iso_time": "",
+      "sport": "American Football",
+      "sport_slug": "american-football",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/football/usa-nfl/ma12087818/new-orleans-saints_arizona-cardinals/info",
+      "slug": "new-orleans-saints-vs-arizona-cardinals",
+      "subtitle": "",
+      "related_events": [
+        {
+          "title": "Baltimore Ravens vs Cleveland Browns",
+          "time": "19:00",
+          "sender": "Sportschau Live",
+          "slug": "baltimore-ravens-vs-cleveland-browns"
+        },
+        {
+          "title": "New York Jets vs New England Patriots",
+          "time": "19:00",
+          "sender": "Sportschau Live",
+          "slug": "new-york-jets-vs-new-england-patriots"
+        },
+        {
+          "title": "Pittsburgh Steelers vs Carolina Panthers",
+          "time": "19:00",
+          "sender": "Sportschau Live",
+          "slug": "pittsburgh-steelers-vs-carolina-panthers"
+        }
+      ]
+    },
+    {
+      "title": "Atlanta Falcons vs Tampa Bay Buccaneers",
+      "time": "19:00",
+      "iso_time": "",
+      "sport": "American Football",
+      "sport_slug": "american-football",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/football/usa-nfl/ma12087863/atlanta-falcons_tampa-bay-buccaneers/info",
+      "slug": "atlanta-falcons-vs-tampa-bay-buccaneers",
+      "subtitle": "",
+      "related_events": [
+        {
+          "title": "Baltimore Ravens vs Cleveland Browns",
+          "time": "19:00",
+          "sender": "Sportschau Live",
+          "slug": "baltimore-ravens-vs-cleveland-browns"
+        },
+        {
+          "title": "New York Jets vs New England Patriots",
+          "time": "19:00",
+          "sender": "Sportschau Live",
+          "slug": "new-york-jets-vs-new-england-patriots"
+        },
+        {
+          "title": "Pittsburgh Steelers vs Carolina Panthers",
+          "time": "19:00",
+          "sender": "Sportschau Live",
+          "slug": "pittsburgh-steelers-vs-carolina-panthers"
+        }
+      ]
+    },
+    {
+      "title": "Las Vegas Raiders vs Tennessee Titans",
+      "time": "22:05",
+      "iso_time": "",
+      "sport": "American Football",
+      "sport_slug": "american-football",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/football/usa-nfl/ma12087833/las-vegas-raiders_tennessee-titans/info",
+      "slug": "las-vegas-raiders-vs-tennessee-titans",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "Kansas City Chiefs vs San Francisco 49ers",
+      "time": "22:25",
+      "iso_time": "",
+      "sport": "American Football",
+      "sport_slug": "american-football",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/football/usa-nfl/ma12087839/kansas-city-chiefs_san-francisco-49ers/info",
+      "slug": "kansas-city-chiefs-vs-san-francisco-49ers",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "Florida Panthers vs Tampa Bay Lightning",
+      "time": "00:00",
+      "iso_time": "",
+      "sport": "Eishockey",
+      "sport_slug": "eishockey",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/eishockey/nhl/ma12318553/florida-panthers_tampa-bay-lightning/info",
+      "slug": "florida-panthers-vs-tampa-bay-lightning",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "Minnesota Wild vs Winnipeg Jets",
+      "time": "01:00",
+      "iso_time": "",
+      "sport": "Eishockey",
+      "sport_slug": "eishockey",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/eishockey/nhl/ma12318556/minnesota-wild_winnipeg-jets/info",
+      "slug": "minnesota-wild-vs-winnipeg-jets",
+      "subtitle": "",
+      "related_events": [
+        {
+          "title": "Nashville Predators vs Detroit Red Wings",
+          "time": "01:00",
+          "sender": "Sportschau Live",
+          "slug": "nashville-predators-vs-detroit-red-wings"
+        },
+        {
+          "title": "Boston Bruins vs New York Islanders",
+          "time": "01:00",
+          "sender": "Sportschau Live",
+          "slug": "boston-bruins-vs-new-york-islanders"
+        },
+        {
+          "title": "Buffalo Sabres vs New Jersey Devils",
+          "time": "01:00",
+          "sender": "Sportschau Live",
+          "slug": "buffalo-sabres-vs-new-jersey-devils"
+        }
+      ]
+    },
+    {
+      "title": "Nashville Predators vs Detroit Red Wings",
+      "time": "01:00",
+      "iso_time": "",
+      "sport": "Eishockey",
+      "sport_slug": "eishockey",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/eishockey/nhl/ma12318559/nashville-predators_detroit-red-wings/info",
+      "slug": "nashville-predators-vs-detroit-red-wings",
+      "subtitle": "",
+      "related_events": [
+        {
+          "title": "Minnesota Wild vs Winnipeg Jets",
+          "time": "01:00",
+          "sender": "Sportschau Live",
+          "slug": "minnesota-wild-vs-winnipeg-jets"
+        },
+        {
+          "title": "Boston Bruins vs New York Islanders",
+          "time": "01:00",
+          "sender": "Sportschau Live",
+          "slug": "boston-bruins-vs-new-york-islanders"
+        },
+        {
+          "title": "Buffalo Sabres vs New Jersey Devils",
+          "time": "01:00",
+          "sender": "Sportschau Live",
+          "slug": "buffalo-sabres-vs-new-jersey-devils"
+        }
+      ]
+    },
+    {
+      "title": "Boston Bruins vs New York Islanders",
+      "time": "01:00",
+      "iso_time": "",
+      "sport": "Eishockey",
+      "sport_slug": "eishockey",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/eishockey/nhl/ma12318562/boston-bruins_new-york-islanders/info",
+      "slug": "boston-bruins-vs-new-york-islanders",
+      "subtitle": "",
+      "related_events": [
+        {
+          "title": "Minnesota Wild vs Winnipeg Jets",
+          "time": "01:00",
+          "sender": "Sportschau Live",
+          "slug": "minnesota-wild-vs-winnipeg-jets"
+        },
+        {
+          "title": "Nashville Predators vs Detroit Red Wings",
+          "time": "01:00",
+          "sender": "Sportschau Live",
+          "slug": "nashville-predators-vs-detroit-red-wings"
+        },
+        {
+          "title": "Buffalo Sabres vs New Jersey Devils",
+          "time": "01:00",
+          "sender": "Sportschau Live",
+          "slug": "buffalo-sabres-vs-new-jersey-devils"
+        }
+      ]
+    },
+    {
+      "title": "Buffalo Sabres vs New Jersey Devils",
+      "time": "01:00",
+      "iso_time": "",
+      "sport": "Eishockey",
+      "sport_slug": "eishockey",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/eishockey/nhl/ma12318565/buffalo-sabres_new-jersey-devils/info",
+      "slug": "buffalo-sabres-vs-new-jersey-devils",
+      "subtitle": "",
+      "related_events": [
+        {
+          "title": "Minnesota Wild vs Winnipeg Jets",
+          "time": "01:00",
+          "sender": "Sportschau Live",
+          "slug": "minnesota-wild-vs-winnipeg-jets"
+        },
+        {
+          "title": "Nashville Predators vs Detroit Red Wings",
+          "time": "01:00",
+          "sender": "Sportschau Live",
+          "slug": "nashville-predators-vs-detroit-red-wings"
+        },
+        {
+          "title": "Boston Bruins vs New York Islanders",
+          "time": "01:00",
+          "sender": "Sportschau Live",
+          "slug": "boston-bruins-vs-new-york-islanders"
+        }
+      ]
+    },
+    {
+      "title": "Carolina Hurricanes vs Pittsburgh Penguins",
+      "time": "01:00",
+      "iso_time": "",
+      "sport": "Eishockey",
+      "sport_slug": "eishockey",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/eishockey/nhl/ma12318568/carolina-hurricanes_pittsburgh-penguins/info",
+      "slug": "carolina-hurricanes-vs-pittsburgh-penguins",
+      "subtitle": "",
+      "related_events": [
+        {
+          "title": "Minnesota Wild vs Winnipeg Jets",
+          "time": "01:00",
+          "sender": "Sportschau Live",
+          "slug": "minnesota-wild-vs-winnipeg-jets"
+        },
+        {
+          "title": "Nashville Predators vs Detroit Red Wings",
+          "time": "01:00",
+          "sender": "Sportschau Live",
+          "slug": "nashville-predators-vs-detroit-red-wings"
+        },
+        {
+          "title": "Boston Bruins vs New York Islanders",
+          "time": "01:00",
+          "sender": "Sportschau Live",
+          "slug": "boston-bruins-vs-new-york-islanders"
+        }
+      ]
+    },
+    {
+      "title": "Montréal Canadiens vs Toronto Maple Leafs",
+      "time": "01:00",
+      "iso_time": "",
+      "sport": "Eishockey",
+      "sport_slug": "eishockey",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/eishockey/nhl/ma12318571/montreal-canadiens_toronto-maple-leafs/info",
+      "slug": "montreal-canadiens-vs-toronto-maple-leafs",
+      "subtitle": "",
+      "related_events": [
+        {
+          "title": "Minnesota Wild vs Winnipeg Jets",
+          "time": "01:00",
+          "sender": "Sportschau Live",
+          "slug": "minnesota-wild-vs-winnipeg-jets"
+        },
+        {
+          "title": "Nashville Predators vs Detroit Red Wings",
+          "time": "01:00",
+          "sender": "Sportschau Live",
+          "slug": "nashville-predators-vs-detroit-red-wings"
+        },
+        {
+          "title": "Boston Bruins vs New York Islanders",
+          "time": "01:00",
+          "sender": "Sportschau Live",
+          "slug": "boston-bruins-vs-new-york-islanders"
+        }
+      ]
+    },
+    {
+      "title": "Washington Capitals vs Columbus Blue Jackets",
+      "time": "02:00",
+      "iso_time": "",
+      "sport": "Eishockey",
+      "sport_slug": "eishockey",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/eishockey/nhl/ma12318574/washington-capitals_columbus-blue-jackets/info",
+      "slug": "washington-capitals-vs-columbus-blue-jackets",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "Los Angeles Kings vs Utah Mammoth",
+      "time": "04:00",
+      "iso_time": "",
+      "sport": "Eishockey",
+      "sport_slug": "eishockey",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/eishockey/nhl/ma12318577/los-angeles-kings_utah-mammoth/info",
+      "slug": "los-angeles-kings-vs-utah-mammoth",
+      "subtitle": "",
+      "related_events": [
+        {
+          "title": "San Jose Sharks vs Vegas Golden Knights",
+          "time": "04:00",
+          "sender": "Sportschau Live",
+          "slug": "san-jose-sharks-vs-vegas-golden-knights"
+        },
+        {
+          "title": "Calgary Flames vs Vancouver Canucks",
+          "time": "04:00",
+          "sender": "Sportschau Live",
+          "slug": "calgary-flames-vs-vancouver-canucks"
+        }
+      ]
+    },
+    {
+      "title": "San Jose Sharks vs Vegas Golden Knights",
+      "time": "04:00",
+      "iso_time": "",
+      "sport": "Eishockey",
+      "sport_slug": "eishockey",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/eishockey/nhl/ma12318580/san-jose-sharks_vegas-golden-knights/info",
+      "slug": "san-jose-sharks-vs-vegas-golden-knights",
+      "subtitle": "",
+      "related_events": [
+        {
+          "title": "Los Angeles Kings vs Utah Mammoth",
+          "time": "04:00",
+          "sender": "Sportschau Live",
+          "slug": "los-angeles-kings-vs-utah-mammoth"
+        },
+        {
+          "title": "Calgary Flames vs Vancouver Canucks",
+          "time": "04:00",
+          "sender": "Sportschau Live",
+          "slug": "calgary-flames-vs-vancouver-canucks"
+        }
+      ]
+    },
+    {
+      "title": "Calgary Flames vs Vancouver Canucks",
+      "time": "04:00",
+      "iso_time": "",
+      "sport": "Eishockey",
+      "sport_slug": "eishockey",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/eishockey/nhl/ma12318583/calgary-flames_vancouver-canucks/info",
+      "slug": "calgary-flames-vs-vancouver-canucks",
+      "subtitle": "",
+      "related_events": [
+        {
+          "title": "Los Angeles Kings vs Utah Mammoth",
+          "time": "04:00",
+          "sender": "Sportschau Live",
+          "slug": "los-angeles-kings-vs-utah-mammoth"
+        },
+        {
+          "title": "San Jose Sharks vs Vegas Golden Knights",
+          "time": "04:00",
+          "sender": "Sportschau Live",
+          "slug": "san-jose-sharks-vs-vegas-golden-knights"
+        }
+      ]
+    },
+    {
+      "title": "Chicago Blackhawks vs Philadelphia Flyers",
+      "time": "21:00",
+      "iso_time": "",
+      "sport": "Eishockey",
+      "sport_slug": "eishockey",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/eishockey/nhl/ma12318586/chicago-blackhawks_philadelphia-flyers/info",
+      "slug": "chicago-blackhawks-vs-philadelphia-flyers",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "St. Louis Blues vs New York Rangers",
+      "time": "23:00",
+      "iso_time": "",
+      "sport": "Eishockey",
+      "sport_slug": "eishockey",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/eishockey/nhl/ma12318589/st-louis-blues_new-york-rangers/info",
+      "slug": "st-louis-blues-vs-new-york-rangers",
+      "subtitle": "",
+      "related_events": []
+    }
+  ]
+}
