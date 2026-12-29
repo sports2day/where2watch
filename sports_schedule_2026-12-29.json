@@ -1,0 +1,845 @@
+{
+  "date": "2026-12-29",
+  "events": [
+    {
+      "title": " vs ",
+      "time": "16:30",
+      "iso_time": "",
+      "sport": "Skispringen",
+      "sport_slug": "skispringen",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/skispringen/co841/vierschanzentournee/ma12106975/ergebnisse",
+      "slug": "vs",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": " vs ",
+      "time": "11:30",
+      "iso_time": "",
+      "sport": "Ski Alpin",
+      "sport_slug": "ski-alpin",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/ski-alpin/co795/bormio/ma12539502/ergebnisse",
+      "slug": "vs",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": " vs ",
+      "time": "10:00",
+      "iso_time": "",
+      "sport": "Ski Alpin",
+      "sport_slug": "ski-alpin",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/ski-alpin/co21348/dachstein-west---gosau/ma12539508/ergebnisse",
+      "slug": "vs",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "Hull City vs Leeds United",
+      "time": "20:30",
+      "iso_time": "",
+      "sport": "Fußball",
+      "sport_slug": "fussball",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/ma12153673/hull-city_leeds-united/info",
+      "slug": "hull-city-vs-leeds-united",
+      "subtitle": "",
+      "related_events": [
+        {
+          "title": "Tottenham Hotspur vs Brighton & Hove Albion",
+          "time": "20:30",
+          "sender": "Sportschau Live",
+          "slug": "tottenham-hotspur-vs-brighton-hove-albion"
+        }
+      ]
+    },
+    {
+      "title": "Tottenham Hotspur vs Brighton & Hove Albion",
+      "time": "20:30",
+      "iso_time": "",
+      "sport": "Fußball",
+      "sport_slug": "fussball",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/ma12153685/tottenham-hotspur_brighton--hove-albion/info",
+      "slug": "tottenham-hotspur-vs-brighton-hove-albion",
+      "subtitle": "",
+      "related_events": [
+        {
+          "title": "Hull City vs Leeds United",
+          "time": "20:30",
+          "sender": "Sportschau Live",
+          "slug": "hull-city-vs-leeds-united"
+        }
+      ]
+    },
+    {
+      "title": "Everton FC vs Manchester City",
+      "time": "21:15",
+      "iso_time": "",
+      "sport": "Fußball",
+      "sport_slug": "fussball",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/ma12153667/everton-fc_manchester-city/info",
+      "slug": "everton-fc-vs-manchester-city",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "VET-CONCEPT Gladiators Trier vs SYNTAINICS MBC",
+      "time": "18:30",
+      "iso_time": "",
+      "sport": "Basketball",
+      "sport_slug": "basketball",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/basketball/deutschland-bbl/ma12416011/vet-concept-gladiators-trier_syntainics-mbc/info",
+      "slug": "vet-concept-gladiators-trier-vs-syntainics-mbc",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "Fitness First Würzburg Baskets vs Science City Jena",
+      "time": "20:00",
+      "iso_time": "",
+      "sport": "Basketball",
+      "sport_slug": "basketball",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/basketball/deutschland-bbl/ma12416014/fitness-first-wuerzburg-baskets_science-city-jena/info",
+      "slug": "fitness-first-wurzburg-baskets-vs-science-city-jena",
+      "subtitle": "",
+      "related_events": [
+        {
+          "title": "Hapoel Tel Aviv vs Maccabi Tel Aviv",
+          "time": "20:00",
+          "sender": "Sportschau Live",
+          "slug": "hapoel-tel-aviv-vs-maccabi-tel-aviv"
+        },
+        {
+          "title": "ROSTOCK SEAWOLVES vs Derthona Basket",
+          "time": "20:00",
+          "sender": "Sportschau Live",
+          "slug": "rostock-seawolves-vs-derthona-basket"
+        },
+        {
+          "title": "Reyer Venezia vs La Laguna Tenerife",
+          "time": "20:00",
+          "sender": "Sportschau Live",
+          "slug": "reyer-venezia-vs-la-laguna-tenerife"
+        }
+      ]
+    },
+    {
+      "title": "Fenerbahçe vs Panathinaikos",
+      "time": "18:45",
+      "iso_time": "",
+      "sport": "Basketball",
+      "sport_slug": "basketball",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/basketball/euroleague-basketball/ma12386141/fenerbahce_panathinaikos/info",
+      "slug": "fenerbahce-vs-panathinaikos",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "Hapoel Tel Aviv vs Maccabi Tel Aviv",
+      "time": "20:00",
+      "iso_time": "",
+      "sport": "Basketball",
+      "sport_slug": "basketball",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/basketball/euroleague-basketball/ma12386144/hapoel-tel-aviv_maccabi-tel-aviv/info",
+      "slug": "hapoel-tel-aviv-vs-maccabi-tel-aviv",
+      "subtitle": "",
+      "related_events": [
+        {
+          "title": "Fitness First Würzburg Baskets vs Science City Jena",
+          "time": "20:00",
+          "sender": "Sportschau Live",
+          "slug": "fitness-first-wurzburg-baskets-vs-science-city-jena"
+        },
+        {
+          "title": "ROSTOCK SEAWOLVES vs Derthona Basket",
+          "time": "20:00",
+          "sender": "Sportschau Live",
+          "slug": "rostock-seawolves-vs-derthona-basket"
+        },
+        {
+          "title": "Reyer Venezia vs La Laguna Tenerife",
+          "time": "20:00",
+          "sender": "Sportschau Live",
+          "slug": "reyer-venezia-vs-la-laguna-tenerife"
+        }
+      ]
+    },
+    {
+      "title": "Saski Baskonia vs Valencia Basket",
+      "time": "20:30",
+      "iso_time": "",
+      "sport": "Basketball",
+      "sport_slug": "basketball",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/basketball/euroleague-basketball/ma12386147/saski-baskonia_valencia-basket/info",
+      "slug": "saski-baskonia-vs-valencia-basket",
+      "subtitle": "",
+      "related_events": [
+        {
+          "title": "Maxima Roma vs BC Siauliai",
+          "time": "20:30",
+          "sender": "Sportschau Live",
+          "slug": "maxima-roma-vs-bc-siauliai"
+        },
+        {
+          "title": "Bàsquet Manresa vs BK Balkan",
+          "time": "20:30",
+          "sender": "Sportschau Live",
+          "slug": "basquet-manresa-vs-bk-balkan"
+        }
+      ]
+    },
+    {
+      "title": "KK Partizan vs Žalgiris Kaunas",
+      "time": "20:45",
+      "iso_time": "",
+      "sport": "Basketball",
+      "sport_slug": "basketball",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/basketball/euroleague-basketball/ma12386150/kk-partizan_zalgiris-kaunas/info",
+      "slug": "kk-partizan-vs-zalgiris-kaunas",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "Real Madrid vs Dubai Basketball",
+      "time": "21:00",
+      "iso_time": "",
+      "sport": "Basketball",
+      "sport_slug": "basketball",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/basketball/euroleague-basketball/ma12386153/real-madrid_dubai-basketball/info",
+      "slug": "real-madrid-vs-dubai-basketball",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "ROSTOCK SEAWOLVES vs Derthona Basket",
+      "time": "20:00",
+      "iso_time": "",
+      "sport": "Basketball",
+      "sport_slug": "basketball",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/basketball/uleb-euro-cup/ma12322324/rostock-seawolves_derthona-basket/info",
+      "slug": "rostock-seawolves-vs-derthona-basket",
+      "subtitle": "",
+      "related_events": [
+        {
+          "title": "Fitness First Würzburg Baskets vs Science City Jena",
+          "time": "20:00",
+          "sender": "Sportschau Live",
+          "slug": "fitness-first-wurzburg-baskets-vs-science-city-jena"
+        },
+        {
+          "title": "Hapoel Tel Aviv vs Maccabi Tel Aviv",
+          "time": "20:00",
+          "sender": "Sportschau Live",
+          "slug": "hapoel-tel-aviv-vs-maccabi-tel-aviv"
+        },
+        {
+          "title": "Reyer Venezia vs La Laguna Tenerife",
+          "time": "20:00",
+          "sender": "Sportschau Live",
+          "slug": "reyer-venezia-vs-la-laguna-tenerife"
+        }
+      ]
+    },
+    {
+      "title": "Türk Telekom Ankara vs London Lions",
+      "time": "17:30",
+      "iso_time": "",
+      "sport": "Basketball",
+      "sport_slug": "basketball",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/basketball/uleb-euro-cup/ma12322330/tuerk-telekom-ankara_london-lions/info",
+      "slug": "turk-telekom-ankara-vs-london-lions",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "Reyer Venezia vs La Laguna Tenerife",
+      "time": "20:00",
+      "iso_time": "",
+      "sport": "Basketball",
+      "sport_slug": "basketball",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/basketball/uleb-euro-cup/ma12322327/reyer-venezia_la-laguna-tenerife/info",
+      "slug": "reyer-venezia-vs-la-laguna-tenerife",
+      "subtitle": "",
+      "related_events": [
+        {
+          "title": "Fitness First Würzburg Baskets vs Science City Jena",
+          "time": "20:00",
+          "sender": "Sportschau Live",
+          "slug": "fitness-first-wurzburg-baskets-vs-science-city-jena"
+        },
+        {
+          "title": "Hapoel Tel Aviv vs Maccabi Tel Aviv",
+          "time": "20:00",
+          "sender": "Sportschau Live",
+          "slug": "hapoel-tel-aviv-vs-maccabi-tel-aviv"
+        },
+        {
+          "title": "ROSTOCK SEAWOLVES vs Derthona Basket",
+          "time": "20:00",
+          "sender": "Sportschau Live",
+          "slug": "rostock-seawolves-vs-derthona-basket"
+        }
+      ]
+    },
+    {
+      "title": "Maxima Roma vs BC Siauliai",
+      "time": "20:30",
+      "iso_time": "",
+      "sport": "Basketball",
+      "sport_slug": "basketball",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/basketball/uleb-euro-cup/ma12322645/maxima-roma_bc-siauliai/info",
+      "slug": "maxima-roma-vs-bc-siauliai",
+      "subtitle": "",
+      "related_events": [
+        {
+          "title": "Saski Baskonia vs Valencia Basket",
+          "time": "20:30",
+          "sender": "Sportschau Live",
+          "slug": "saski-baskonia-vs-valencia-basket"
+        },
+        {
+          "title": "Bàsquet Manresa vs BK Balkan",
+          "time": "20:30",
+          "sender": "Sportschau Live",
+          "slug": "basquet-manresa-vs-bk-balkan"
+        }
+      ]
+    },
+    {
+      "title": "KK Budućnost vs Aquila Trento",
+      "time": "19:00",
+      "iso_time": "",
+      "sport": "Basketball",
+      "sport_slug": "basketball",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/basketball/uleb-euro-cup/ma12322342/kk-buducnost_aquila-trento/info",
+      "slug": "kk-buducnost-vs-aquila-trento",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "JL Bourg vs NINERS Chemnitz",
+      "time": "19:30",
+      "iso_time": "",
+      "sport": "Basketball",
+      "sport_slug": "basketball",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/basketball/uleb-euro-cup/ma12322345/jl-bourg_niners-chemnitz/info",
+      "slug": "jl-bourg-vs-niners-chemnitz",
+      "subtitle": "",
+      "related_events": [
+        {
+          "title": "PAOK Saloniki vs Bahçeşehir Koleji",
+          "time": "19:30",
+          "sender": "Sportschau Live",
+          "slug": "paok-saloniki-vs-bahcesehir-koleji"
+        }
+      ]
+    },
+    {
+      "title": "PAOK Saloniki vs Bahçeşehir Koleji",
+      "time": "19:30",
+      "iso_time": "",
+      "sport": "Basketball",
+      "sport_slug": "basketball",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/basketball/uleb-euro-cup/ma12322351/paok-saloniki_bahcesehir-koleji/info",
+      "slug": "paok-saloniki-vs-bahcesehir-koleji",
+      "subtitle": "",
+      "related_events": [
+        {
+          "title": "JL Bourg vs NINERS Chemnitz",
+          "time": "19:30",
+          "sender": "Sportschau Live",
+          "slug": "jl-bourg-vs-niners-chemnitz"
+        }
+      ]
+    },
+    {
+      "title": "Bàsquet Manresa vs BK Balkan",
+      "time": "20:30",
+      "iso_time": "",
+      "sport": "Basketball",
+      "sport_slug": "basketball",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/basketball/uleb-euro-cup/ma12322354/basquet-manresa_bk-balkan/info",
+      "slug": "basquet-manresa-vs-bk-balkan",
+      "subtitle": "",
+      "related_events": [
+        {
+          "title": "Saski Baskonia vs Valencia Basket",
+          "time": "20:30",
+          "sender": "Sportschau Live",
+          "slug": "saski-baskonia-vs-valencia-basket"
+        },
+        {
+          "title": "Maxima Roma vs BC Siauliai",
+          "time": "20:30",
+          "sender": "Sportschau Live",
+          "slug": "maxima-roma-vs-bc-siauliai"
+        }
+      ]
+    },
+    {
+      "title": "Kölner Haie vs EHC München",
+      "time": "19:30",
+      "iso_time": "",
+      "sport": "Eishockey",
+      "sport_slug": "eishockey",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/eishockey/deutschland-del/ma12189979/koelner-haie_ehc-muenchen/info",
+      "slug": "kolner-haie-vs-ehc-munchen",
+      "subtitle": "",
+      "related_events": [
+        {
+          "title": "Eisbären Berlin vs Augsburger Panther",
+          "time": "19:30",
+          "sender": "Sportschau Live",
+          "slug": "eisbaren-berlin-vs-augsburger-panther"
+        },
+        {
+          "title": "Krefeld Pinguine vs Fischtown Pinguins",
+          "time": "19:30",
+          "sender": "Sportschau Live",
+          "slug": "krefeld-pinguine-vs-fischtown-pinguins"
+        },
+        {
+          "title": "Straubing Tigers vs Grizzlys Wolfsburg",
+          "time": "19:30",
+          "sender": "Sportschau Live",
+          "slug": "straubing-tigers-vs-grizzlys-wolfsburg"
+        }
+      ]
+    },
+    {
+      "title": "Eisbären Berlin vs Augsburger Panther",
+      "time": "19:30",
+      "iso_time": "",
+      "sport": "Eishockey",
+      "sport_slug": "eishockey",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/eishockey/deutschland-del/ma12189982/eisbaeren-berlin_augsburger-panther/info",
+      "slug": "eisbaren-berlin-vs-augsburger-panther",
+      "subtitle": "",
+      "related_events": [
+        {
+          "title": "Kölner Haie vs EHC München",
+          "time": "19:30",
+          "sender": "Sportschau Live",
+          "slug": "kolner-haie-vs-ehc-munchen"
+        },
+        {
+          "title": "Krefeld Pinguine vs Fischtown Pinguins",
+          "time": "19:30",
+          "sender": "Sportschau Live",
+          "slug": "krefeld-pinguine-vs-fischtown-pinguins"
+        },
+        {
+          "title": "Straubing Tigers vs Grizzlys Wolfsburg",
+          "time": "19:30",
+          "sender": "Sportschau Live",
+          "slug": "straubing-tigers-vs-grizzlys-wolfsburg"
+        }
+      ]
+    },
+    {
+      "title": "Krefeld Pinguine vs Fischtown Pinguins",
+      "time": "19:30",
+      "iso_time": "",
+      "sport": "Eishockey",
+      "sport_slug": "eishockey",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/eishockey/deutschland-del/ma12189985/krefeld-pinguine_fischtown-pinguins/info",
+      "slug": "krefeld-pinguine-vs-fischtown-pinguins",
+      "subtitle": "",
+      "related_events": [
+        {
+          "title": "Kölner Haie vs EHC München",
+          "time": "19:30",
+          "sender": "Sportschau Live",
+          "slug": "kolner-haie-vs-ehc-munchen"
+        },
+        {
+          "title": "Eisbären Berlin vs Augsburger Panther",
+          "time": "19:30",
+          "sender": "Sportschau Live",
+          "slug": "eisbaren-berlin-vs-augsburger-panther"
+        },
+        {
+          "title": "Straubing Tigers vs Grizzlys Wolfsburg",
+          "time": "19:30",
+          "sender": "Sportschau Live",
+          "slug": "straubing-tigers-vs-grizzlys-wolfsburg"
+        }
+      ]
+    },
+    {
+      "title": "Straubing Tigers vs Grizzlys Wolfsburg",
+      "time": "19:30",
+      "iso_time": "",
+      "sport": "Eishockey",
+      "sport_slug": "eishockey",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/eishockey/deutschland-del/ma12189988/straubing-tigers_grizzlys-wolfsburg/info",
+      "slug": "straubing-tigers-vs-grizzlys-wolfsburg",
+      "subtitle": "",
+      "related_events": [
+        {
+          "title": "Kölner Haie vs EHC München",
+          "time": "19:30",
+          "sender": "Sportschau Live",
+          "slug": "kolner-haie-vs-ehc-munchen"
+        },
+        {
+          "title": "Eisbären Berlin vs Augsburger Panther",
+          "time": "19:30",
+          "sender": "Sportschau Live",
+          "slug": "eisbaren-berlin-vs-augsburger-panther"
+        },
+        {
+          "title": "Krefeld Pinguine vs Fischtown Pinguins",
+          "time": "19:30",
+          "sender": "Sportschau Live",
+          "slug": "krefeld-pinguine-vs-fischtown-pinguins"
+        }
+      ]
+    },
+    {
+      "title": "Schwenninger Wild Wings vs Löwen Frankfurt",
+      "time": "19:30",
+      "iso_time": "",
+      "sport": "Eishockey",
+      "sport_slug": "eishockey",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/eishockey/deutschland-del/ma12189991/schwenninger-wild-wings_loewen-frankfurt/info",
+      "slug": "schwenninger-wild-wings-vs-lowen-frankfurt",
+      "subtitle": "",
+      "related_events": [
+        {
+          "title": "Kölner Haie vs EHC München",
+          "time": "19:30",
+          "sender": "Sportschau Live",
+          "slug": "kolner-haie-vs-ehc-munchen"
+        },
+        {
+          "title": "Eisbären Berlin vs Augsburger Panther",
+          "time": "19:30",
+          "sender": "Sportschau Live",
+          "slug": "eisbaren-berlin-vs-augsburger-panther"
+        },
+        {
+          "title": "Krefeld Pinguine vs Fischtown Pinguins",
+          "time": "19:30",
+          "sender": "Sportschau Live",
+          "slug": "krefeld-pinguine-vs-fischtown-pinguins"
+        }
+      ]
+    },
+    {
+      "title": "Casa Pia AC vs FC Famalicão",
+      "time": "19:45",
+      "iso_time": "",
+      "sport": "Fußball",
+      "sport_slug": "fussball",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/fussball/portugal-primeira-liga/ma12223963/casa-pia-ac_fc-famalicao/info",
+      "slug": "casa-pia-ac-vs-fc-famalicao",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "SL Benfica vs Sporting CP",
+      "time": "21:45",
+      "iso_time": "",
+      "sport": "Fußball",
+      "sport_slug": "fussball",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/fussball/portugal-primeira-liga/ma12223960/sl-benfica_sporting-cp/info",
+      "slug": "sl-benfica-vs-sporting-cp",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "Toronto Raptors vs New Orleans Pelicans",
+      "time": "01:30",
+      "iso_time": "",
+      "sport": "Basketball",
+      "sport_slug": "basketball",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/basketball/usa-nba/ma12456326/toronto-raptors_new-orleans-pelicans/info",
+      "slug": "toronto-raptors-vs-new-orleans-pelicans",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "Boston Celtics vs Cleveland Cavaliers",
+      "time": "02:00",
+      "iso_time": "",
+      "sport": "Basketball",
+      "sport_slug": "basketball",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/basketball/usa-nba/ma12456329/boston-celtics_cleveland-cavaliers/info",
+      "slug": "boston-celtics-vs-cleveland-cavaliers",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "Phoenix Suns vs Golden State Warriors",
+      "time": "03:00",
+      "iso_time": "",
+      "sport": "Basketball",
+      "sport_slug": "basketball",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/basketball/usa-nba/ma12456332/phoenix-suns_golden-state-warriors/info",
+      "slug": "phoenix-suns-vs-golden-state-warriors",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "Denver Nuggets vs Minnesota Timberwolves",
+      "time": "04:30",
+      "iso_time": "",
+      "sport": "Basketball",
+      "sport_slug": "basketball",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/basketball/usa-nba/ma12458558/denver-nuggets_minnesota-timberwolves/info",
+      "slug": "denver-nuggets-vs-minnesota-timberwolves",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "Detroit Lions vs New York Giants",
+      "time": "02:15",
+      "iso_time": "",
+      "sport": "American Football",
+      "sport_slug": "american-football",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/football/usa-nfl/ma12087851/detroit-lions_new-york-giants/info",
+      "slug": "detroit-lions-vs-new-york-giants",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "Buffalo Sabres vs Detroit Red Wings",
+      "time": "01:00",
+      "iso_time": "",
+      "sport": "Eishockey",
+      "sport_slug": "eishockey",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/eishockey/nhl/ma12318610/buffalo-sabres_detroit-red-wings/info",
+      "slug": "buffalo-sabres-vs-detroit-red-wings",
+      "subtitle": "",
+      "related_events": [
+        {
+          "title": "Carolina Hurricanes vs Tampa Bay Lightning",
+          "time": "01:00",
+          "sender": "Sportschau Live",
+          "slug": "carolina-hurricanes-vs-tampa-bay-lightning"
+        },
+        {
+          "title": "Florida Panthers vs Nashville Predators",
+          "time": "01:00",
+          "sender": "Sportschau Live",
+          "slug": "florida-panthers-vs-nashville-predators"
+        },
+        {
+          "title": "Washington Capitals vs Edmonton Oilers",
+          "time": "01:00",
+          "sender": "Sportschau Live",
+          "slug": "washington-capitals-vs-edmonton-oilers"
+        }
+      ]
+    },
+    {
+      "title": "Carolina Hurricanes vs Tampa Bay Lightning",
+      "time": "01:00",
+      "iso_time": "",
+      "sport": "Eishockey",
+      "sport_slug": "eishockey",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/eishockey/nhl/ma12318613/carolina-hurricanes_tampa-bay-lightning/info",
+      "slug": "carolina-hurricanes-vs-tampa-bay-lightning",
+      "subtitle": "",
+      "related_events": [
+        {
+          "title": "Buffalo Sabres vs Detroit Red Wings",
+          "time": "01:00",
+          "sender": "Sportschau Live",
+          "slug": "buffalo-sabres-vs-detroit-red-wings"
+        },
+        {
+          "title": "Florida Panthers vs Nashville Predators",
+          "time": "01:00",
+          "sender": "Sportschau Live",
+          "slug": "florida-panthers-vs-nashville-predators"
+        },
+        {
+          "title": "Washington Capitals vs Edmonton Oilers",
+          "time": "01:00",
+          "sender": "Sportschau Live",
+          "slug": "washington-capitals-vs-edmonton-oilers"
+        }
+      ]
+    },
+    {
+      "title": "Florida Panthers vs Nashville Predators",
+      "time": "01:00",
+      "iso_time": "",
+      "sport": "Eishockey",
+      "sport_slug": "eishockey",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/eishockey/nhl/ma12318616/florida-panthers_nashville-predators/info",
+      "slug": "florida-panthers-vs-nashville-predators",
+      "subtitle": "",
+      "related_events": [
+        {
+          "title": "Buffalo Sabres vs Detroit Red Wings",
+          "time": "01:00",
+          "sender": "Sportschau Live",
+          "slug": "buffalo-sabres-vs-detroit-red-wings"
+        },
+        {
+          "title": "Carolina Hurricanes vs Tampa Bay Lightning",
+          "time": "01:00",
+          "sender": "Sportschau Live",
+          "slug": "carolina-hurricanes-vs-tampa-bay-lightning"
+        },
+        {
+          "title": "Washington Capitals vs Edmonton Oilers",
+          "time": "01:00",
+          "sender": "Sportschau Live",
+          "slug": "washington-capitals-vs-edmonton-oilers"
+        }
+      ]
+    },
+    {
+      "title": "Washington Capitals vs Edmonton Oilers",
+      "time": "01:00",
+      "iso_time": "",
+      "sport": "Eishockey",
+      "sport_slug": "eishockey",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/eishockey/nhl/ma12318619/washington-capitals_edmonton-oilers/info",
+      "slug": "washington-capitals-vs-edmonton-oilers",
+      "subtitle": "",
+      "related_events": [
+        {
+          "title": "Buffalo Sabres vs Detroit Red Wings",
+          "time": "01:00",
+          "sender": "Sportschau Live",
+          "slug": "buffalo-sabres-vs-detroit-red-wings"
+        },
+        {
+          "title": "Carolina Hurricanes vs Tampa Bay Lightning",
+          "time": "01:00",
+          "sender": "Sportschau Live",
+          "slug": "carolina-hurricanes-vs-tampa-bay-lightning"
+        },
+        {
+          "title": "Florida Panthers vs Nashville Predators",
+          "time": "01:00",
+          "sender": "Sportschau Live",
+          "slug": "florida-panthers-vs-nashville-predators"
+        }
+      ]
+    },
+    {
+      "title": "Winnipeg Jets vs San Jose Sharks",
+      "time": "01:00",
+      "iso_time": "",
+      "sport": "Eishockey",
+      "sport_slug": "eishockey",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/eishockey/nhl/ma12318622/winnipeg-jets_san-jose-sharks/info",
+      "slug": "winnipeg-jets-vs-san-jose-sharks",
+      "subtitle": "",
+      "related_events": [
+        {
+          "title": "Buffalo Sabres vs Detroit Red Wings",
+          "time": "01:00",
+          "sender": "Sportschau Live",
+          "slug": "buffalo-sabres-vs-detroit-red-wings"
+        },
+        {
+          "title": "Carolina Hurricanes vs Tampa Bay Lightning",
+          "time": "01:00",
+          "sender": "Sportschau Live",
+          "slug": "carolina-hurricanes-vs-tampa-bay-lightning"
+        },
+        {
+          "title": "Florida Panthers vs Nashville Predators",
+          "time": "01:00",
+          "sender": "Sportschau Live",
+          "slug": "florida-panthers-vs-nashville-predators"
+        }
+      ]
+    },
+    {
+      "title": "Vancouver Canucks vs Los Angeles Kings",
+      "time": "03:30",
+      "iso_time": "",
+      "sport": "Eishockey",
+      "sport_slug": "eishockey",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/eishockey/nhl/ma12318625/vancouver-canucks_los-angeles-kings/info",
+      "slug": "vancouver-canucks-vs-los-angeles-kings",
+      "subtitle": "",
+      "related_events": []
+    }
+  ]
+}
