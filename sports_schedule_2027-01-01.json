@@ -1,0 +1,1284 @@
+{
+  "date": "2027-01-01",
+  "events": [
+    {
+      "title": " vs ",
+      "time": "16:30",
+      "iso_time": "",
+      "sport": "Skispringen",
+      "sport_slug": "skispringen",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/skispringen/co841/vierschanzentournee/ma12106987/ergebnisse",
+      "slug": "vs",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": " vs ",
+      "time": "10:00",
+      "iso_time": "",
+      "sport": "Langlauf",
+      "sport_slug": "langlauf",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/langlauf/co838/tour-de-ski/ma12540150/ergebnisse",
+      "slug": "vs",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": " vs ",
+      "time": "10:30",
+      "iso_time": "",
+      "sport": "Langlauf",
+      "sport_slug": "langlauf",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/langlauf/co837/tour-de-ski/ma12540117/ergebnisse",
+      "slug": "vs",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "Leeds United vs Everton FC",
+      "time": "21:00",
+      "iso_time": "",
+      "sport": "Fußball",
+      "sport_slug": "fussball",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/ma12153703/leeds-united_everton-fc/info",
+      "slug": "leeds-united-vs-everton-fc",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "Sacramento Kings vs Brooklyn Nets",
+      "time": "00:00",
+      "iso_time": "",
+      "sport": "Basketball",
+      "sport_slug": "basketball",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/basketball/usa-nba/ma12456374/sacramento-kings_brooklyn-nets/info",
+      "slug": "sacramento-kings-vs-brooklyn-nets",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "New Orleans Pelicans vs Los Angeles Lakers",
+      "time": "02:00",
+      "iso_time": "",
+      "sport": "Basketball",
+      "sport_slug": "basketball",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/basketball/usa-nba/ma12456377/new-orleans-pelicans_los-angeles-lakers/info",
+      "slug": "new-orleans-pelicans-vs-los-angeles-lakers",
+      "subtitle": "",
+      "related_events": [
+        {
+          "title": "Oklahoma City Thunder vs Miami Heat",
+          "time": "02:00",
+          "sender": "Sportschau Live",
+          "slug": "oklahoma-city-thunder-vs-miami-heat"
+        }
+      ]
+    },
+    {
+      "title": "Oklahoma City Thunder vs Miami Heat",
+      "time": "02:00",
+      "iso_time": "",
+      "sport": "Basketball",
+      "sport_slug": "basketball",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/basketball/usa-nba/ma12456380/oklahoma-city-thunder_miami-heat/info",
+      "slug": "oklahoma-city-thunder-vs-miami-heat",
+      "subtitle": "",
+      "related_events": [
+        {
+          "title": "New Orleans Pelicans vs Los Angeles Lakers",
+          "time": "02:00",
+          "sender": "Sportschau Live",
+          "slug": "new-orleans-pelicans-vs-los-angeles-lakers"
+        }
+      ]
+    },
+    {
+      "title": "Phoenix Suns vs New York Knicks",
+      "time": "03:00",
+      "iso_time": "",
+      "sport": "Basketball",
+      "sport_slug": "basketball",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/basketball/usa-nba/ma12458582/phoenix-suns_new-york-knicks/info",
+      "slug": "phoenix-suns-vs-new-york-knicks",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "Washington Wizards vs San Antonio Spurs",
+      "time": "23:00",
+      "iso_time": "",
+      "sport": "Basketball",
+      "sport_slug": "basketball",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/basketball/usa-nba/ma12458585/washington-wizards_san-antonio-spurs/info",
+      "slug": "washington-wizards-vs-san-antonio-spurs",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "Cincinnati Bengals vs Baltimore Ravens",
+      "time": "02:15",
+      "iso_time": "",
+      "sport": "American Football",
+      "sport_slug": "american-football",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/football/usa-nfl/ma12087641/cincinnati-bengals_baltimore-ravens/info",
+      "slug": "cincinnati-bengals-vs-baltimore-ravens",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "Utah Mammoth vs Colorado Avalanche",
+      "time": "00:00",
+      "iso_time": "",
+      "sport": "Eishockey",
+      "sport_slug": "eishockey",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/eishockey/nhl/ma12305983/utah-mammoth_colorado-avalanche/info",
+      "slug": "utah-mammoth-vs-colorado-avalanche",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "Calgary Flames vs Winnipeg Jets",
+      "time": "02:00",
+      "iso_time": "",
+      "sport": "Eishockey",
+      "sport_slug": "eishockey",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/eishockey/nhl/ma12318691/calgary-flames_winnipeg-jets/info",
+      "slug": "calgary-flames-vs-winnipeg-jets",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "Dallas Stars vs New York Rangers",
+      "time": "03:00",
+      "iso_time": "",
+      "sport": "Eishockey",
+      "sport_slug": "eishockey",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/eishockey/nhl/ma12318694/dallas-stars_new-york-rangers/info",
+      "slug": "dallas-stars-vs-new-york-rangers",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "Nashville Predators vs Florida Panthers",
+      "time": "20:00",
+      "iso_time": "",
+      "sport": "Eishockey",
+      "sport_slug": "eishockey",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/eishockey/nhl/ma12318697/nashville-predators_florida-panthers/info",
+      "slug": "nashville-predators-vs-florida-panthers",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "Chicago Blackhawks vs Boston Bruins",
+      "time": "21:00",
+      "iso_time": "",
+      "sport": "Eishockey",
+      "sport_slug": "eishockey",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/eishockey/nhl/ma12318700/chicago-blackhawks_boston-bruins/info",
+      "slug": "chicago-blackhawks-vs-boston-bruins",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "Anaheim Ducks vs New Jersey Devils",
+      "time": "22:00",
+      "iso_time": "",
+      "sport": "Eishockey",
+      "sport_slug": "eishockey",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/eishockey/nhl/ma12318706/anaheim-ducks_new-jersey-devils/info",
+      "slug": "anaheim-ducks-vs-new-jersey-devils",
+      "subtitle": "",
+      "related_events": [
+        {
+          "title": "San Jose Sharks vs Philadelphia Flyers",
+          "time": "22:00",
+          "sender": "Sportschau Live",
+          "slug": "san-jose-sharks-vs-philadelphia-flyers"
+        }
+      ]
+    },
+    {
+      "title": "San Jose Sharks vs Philadelphia Flyers",
+      "time": "22:00",
+      "iso_time": "",
+      "sport": "Eishockey",
+      "sport_slug": "eishockey",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/eishockey/nhl/ma12318709/san-jose-sharks_philadelphia-flyers/info",
+      "slug": "san-jose-sharks-vs-philadelphia-flyers",
+      "subtitle": "",
+      "related_events": [
+        {
+          "title": "Anaheim Ducks vs New Jersey Devils",
+          "time": "22:00",
+          "sender": "Sportschau Live",
+          "slug": "anaheim-ducks-vs-new-jersey-devils"
+        }
+      ]
+    },
+    {
+      "title": "Dino Prižmić vs Alexander Shevchenko",
+      "time": "03:00",
+      "iso_time": "",
+      "sport": "Tennis",
+      "sport_slug": "tennis",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/tennis/co8781/united-cup/ma12745572/dino-prizmic_alexander-shevchenko/info",
+      "slug": "dino-prizmic-vs-alexander-shevchenko",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "Donna Vekić vs Yulia Putintseva",
+      "time": "05:30",
+      "iso_time": "",
+      "sport": "Tennis",
+      "sport_slug": "tennis",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/tennis/co8781/united-cup/ma12745575/donna-vekic_yulia-putintseva/info",
+      "slug": "donna-vekic-vs-yulia-putintseva",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "Vekic, D. / Pavic, M. vs Popko. D. / Kulambayeva, Z.",
+      "time": "07:00",
+      "iso_time": "",
+      "sport": "Tennis",
+      "sport_slug": "tennis",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/tennis/co8781/united-cup/ma12758616/vekic-d---pavic-m_popko-d---kulambayeva-z/info",
+      "slug": "vekic-d-pavic-m-vs-popko-d-kulambayeva-z",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "Vekic, D. / Pavic, M. vs Kulambayeva, Z. / Shevchenko, A.",
+      "time": "09:10",
+      "iso_time": "",
+      "sport": "Tennis",
+      "sport_slug": "tennis",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/tennis/co8781/united-cup/ma12758736/vekic-d---pavic-m_kulambayeva-z---shevchenko-a/info",
+      "slug": "vekic-d-pavic-m-vs-kulambayeva-z-shevchenko-a",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "Maja Chwalinska vs Belinda Bencic",
+      "time": "10:20",
+      "iso_time": "",
+      "sport": "Tennis",
+      "sport_slug": "tennis",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/tennis/co8781/united-cup/ma12745578/maja-chwalinska_belinda-bencic/info",
+      "slug": "maja-chwalinska-vs-belinda-bencic",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "Hubert Hurkacz vs Jerome Kym",
+      "time": "11:30",
+      "iso_time": "",
+      "sport": "Tennis",
+      "sport_slug": "tennis",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/tennis/co8781/united-cup/ma12745581/hubert-hurkacz_jerome-kym/info",
+      "slug": "hubert-hurkacz-vs-jerome-kym",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "Chwalinska, M. / Zielinski, J. vs Paul, J. / Bencic, B.",
+      "time": "12:40",
+      "iso_time": "",
+      "sport": "Tennis",
+      "sport_slug": "tennis",
+      "sender": "Sportschau Live",
+      "sender_slug": "sportschau-live",
+      "link": "https://www.sportschau.de/live-und-ergebnisse/tennis/co8781/united-cup/ma12758619/chwalinska-m---zielinski-j_paul-j---bencic-b/info",
+      "slug": "chwalinska-m-zielinski-j-vs-paul-j-bencic-b",
+      "subtitle": "",
+      "related_events": []
+    },
+    {
+      "title": "Garmisch-Partenkirchen | Silvesterspringen",
+      "subtitle": "Vierschanzentournee | Frauen | HS 142",
+      "sport": "Skispringen",
+      "sport_slug": "skispringen",
+      "sender": "Eurosport",
+      "sender_slug": "eurosport",
+      "time": "00:20",
+      "iso_time": "2027-01-01T00:20:11+01:00",
+      "link": "https://play.hbomax.com/sport/89522a49-9c8d-554c-b354-e463b3de193e?utm_source=wbd_eurosport_web&utm_campaign=sportsEditorial-program-redirection&utm_medium=owned&utm_content=programsByDate_Program_url",
+      "slug": "garmisch-partenkirchen-silvesterspringen",
+      "related_events": []
+    },
+    {
+      "title": "UK Championship | Finale",
+      "subtitle": "J. Trump - Wu Y. | 2. Session | York",
+      "sport": "Snooker",
+      "sport_slug": "snooker",
+      "sender": "Eurosport",
+      "sender_slug": "eurosport",
+      "time": "00:59",
+      "iso_time": "2027-01-01T00:59:58+01:00",
+      "link": "",
+      "slug": "uk-championship-finale",
+      "related_events": []
+    },
+    {
+      "title": "Garmisch-Partenkirchen | Silvesterspringen",
+      "subtitle": "Vierschanzentournee | Frauen | HS 142",
+      "sport": "Skispringen",
+      "sport_slug": "skispringen",
+      "sender": "Eurosport",
+      "sender_slug": "eurosport",
+      "time": "03:00",
+      "iso_time": "2027-01-01T03:00:25+01:00",
+      "link": "https://play.hbomax.com/sport/19be2d96-8ea4-5510-9d51-5615b84d8f40?utm_source=wbd_eurosport_web&utm_campaign=sportsEditorial-program-redirection&utm_medium=owned&utm_content=programsByDate_Program_url",
+      "slug": "garmisch-partenkirchen-silvesterspringen",
+      "related_events": []
+    },
+    {
+      "title": "Gosau | Riesenslalom | 2. Lauf",
+      "subtitle": "Weltcup | Frauen",
+      "sport": "Ski Alpin",
+      "sport_slug": "ski-alpin",
+      "sender": "Eurosport",
+      "sender_slug": "eurosport",
+      "time": "04:16",
+      "iso_time": "2027-01-01T04:16:40+01:00",
+      "link": "",
+      "slug": "gosau-riesenslalom-2-lauf",
+      "related_events": [
+        {
+          "title": "Gosau | Slalom | 2. Lauf",
+          "time": "05:06",
+          "sender": "Eurosport",
+          "slug": "gosau-slalom-2-lauf"
+        },
+        {
+          "title": "Bormio | Super-G",
+          "time": "05:43",
+          "sender": "Eurosport",
+          "slug": "bormio-super-g"
+        }
+      ]
+    },
+    {
+      "title": "Gosau | Slalom | 2. Lauf",
+      "subtitle": "Weltcup | Frauen",
+      "sport": "Ski Alpin",
+      "sport_slug": "ski-alpin",
+      "sender": "Eurosport",
+      "sender_slug": "eurosport",
+      "time": "05:06",
+      "iso_time": "2027-01-01T05:06:35+01:00",
+      "link": "",
+      "slug": "gosau-slalom-2-lauf",
+      "related_events": [
+        {
+          "title": "Gosau | Riesenslalom | 2. Lauf",
+          "time": "04:16",
+          "sender": "Eurosport",
+          "slug": "gosau-riesenslalom-2-lauf"
+        },
+        {
+          "title": "Bormio | Super-G",
+          "time": "05:43",
+          "sender": "Eurosport",
+          "slug": "bormio-super-g"
+        }
+      ]
+    },
+    {
+      "title": "Bormio | Super-G",
+      "subtitle": "Weltcup | Männer",
+      "sport": "Ski Alpin",
+      "sport_slug": "ski-alpin",
+      "sender": "Eurosport",
+      "sender_slug": "eurosport",
+      "time": "05:43",
+      "iso_time": "2027-01-01T05:43:59+01:00",
+      "link": "",
+      "slug": "bormio-super-g",
+      "related_events": [
+        {
+          "title": "Gosau | Riesenslalom | 2. Lauf",
+          "time": "04:16",
+          "sender": "Eurosport",
+          "slug": "gosau-riesenslalom-2-lauf"
+        },
+        {
+          "title": "Gosau | Slalom | 2. Lauf",
+          "time": "05:06",
+          "sender": "Eurosport",
+          "slug": "gosau-slalom-2-lauf"
+        }
+      ]
+    },
+    {
+      "title": "Garmisch-Partenkirchen | Silvesterspringen",
+      "subtitle": "Vierschanzentournee | Frauen | HS 142",
+      "sport": "Skispringen",
+      "sport_slug": "skispringen",
+      "sender": "Eurosport",
+      "sender_slug": "eurosport",
+      "time": "07:00",
+      "iso_time": "2027-01-01T07:00:05+01:00",
+      "link": "",
+      "slug": "garmisch-partenkirchen-silvesterspringen",
+      "related_events": []
+    },
+    {
+      "title": "Unlock the Power of Sport",
+      "subtitle": "Magazin | Deutscher Kommentar",
+      "sport": "Alle Sportarten",
+      "sport_slug": "alle-sportarten",
+      "sender": "Eurosport",
+      "sender_slug": "eurosport",
+      "time": "08:00",
+      "iso_time": "2027-01-01T08:00:42+01:00",
+      "link": "",
+      "slug": "unlock-the-power-of-sport",
+      "related_events": []
+    },
+    {
+      "title": "Tour de France Femmes avec Zwift 2026 | Highlights",
+      "subtitle": "UCI World Tour | Frauen",
+      "sport": "Radsport",
+      "sport_slug": "radsport",
+      "sender": "Eurosport",
+      "sender_slug": "eurosport",
+      "time": "08:16",
+      "iso_time": "2027-01-01T08:16:38+01:00",
+      "link": "https://play.hbomax.com/sport/51425403-a3ae-5c6e-af51-e08b6c030116?utm_source=wbd_eurosport_web&utm_campaign=sportsEditorial-program-redirection&utm_medium=owned&utm_content=programsByDate_Program_url",
+      "slug": "tour-de-france-femmes-avec-zwift-2026-highlights",
+      "related_events": [
+        {
+          "title": "Tour de France 2026 | Highlights",
+          "time": "09:15",
+          "sender": "Eurosport",
+          "slug": "tour-de-france-2026-highlights"
+        }
+      ]
+    },
+    {
+      "title": "Les Rousses | Klassik-Sprint",
+      "subtitle": "Tour de Ski | Qualifikation",
+      "sport": "Skilanglauf",
+      "sport_slug": "skilanglauf",
+      "sender": "Eurosport",
+      "sender_slug": "eurosport",
+      "time": "08:25",
+      "iso_time": "2027-01-01T08:25:00+01:00",
+      "link": "https://play.hbomax.com/sport/5a10a7d6-33ad-5cb2-9914-837915259948?utm_source=wbd_eurosport_web&utm_campaign=sportsEditorial-program-redirection&utm_medium=owned&utm_content=programsByDate_Program_url",
+      "slug": "les-rousses-klassik-sprint",
+      "related_events": []
+    },
+    {
+      "title": "Les Rousses | Klassik-Sprint",
+      "subtitle": "Tour de Ski | Qualifikation",
+      "sport": "Skilanglauf",
+      "sport_slug": "skilanglauf",
+      "sender": "Eurosport",
+      "sender_slug": "eurosport",
+      "time": "08:25",
+      "iso_time": "2027-01-01T08:25:00+01:00",
+      "link": "https://play.hbomax.com/sport/faf922f2-3b7c-544d-857f-d0710c965359?utm_source=wbd_eurosport_web&utm_campaign=sportsEditorial-program-redirection&utm_medium=owned&utm_content=programsByDate_Program_url",
+      "slug": "les-rousses-klassik-sprint",
+      "related_events": []
+    },
+    {
+      "title": "Tour de France 2026 | Highlights",
+      "subtitle": "UCI World Tour | Männer",
+      "sport": "Radsport",
+      "sport_slug": "radsport",
+      "sender": "Eurosport",
+      "sender_slug": "eurosport",
+      "time": "09:15",
+      "iso_time": "2027-01-01T09:15:05+01:00",
+      "link": "https://play.hbomax.com/sport/fcef7dc4-6f5a-5fd3-9076-cdacb3a8c624?utm_source=wbd_eurosport_web&utm_campaign=sportsEditorial-program-redirection&utm_medium=owned&utm_content=programsByDate_Program_url",
+      "slug": "tour-de-france-2026-highlights",
+      "related_events": [
+        {
+          "title": "Tour de France Femmes avec Zwift 2026 | Highlights",
+          "time": "08:16",
+          "sender": "Eurosport",
+          "slug": "tour-de-france-femmes-avec-zwift-2026-highlights"
+        }
+      ]
+    },
+    {
+      "title": "Unlock the Power of Sport",
+      "subtitle": "Magazin | Deutscher Kommentar",
+      "sport": "Alle Sportarten",
+      "sport_slug": "alle-sportarten",
+      "sender": "Eurosport",
+      "sender_slug": "eurosport",
+      "time": "09:34",
+      "iso_time": "2027-01-01T09:34:00+01:00",
+      "link": "https://play.hbomax.com/sports?utm_campaign=sportsEditorial-program-redirection&utm_source=wbd_eurosport_web&utm_medium=owned&utm_content=programsByDate_Program_url",
+      "slug": "unlock-the-power-of-sport",
+      "related_events": []
+    },
+    {
+      "title": "Les Rousses | Klassik-Sprint",
+      "subtitle": "Tour de Ski",
+      "sport": "Skilanglauf",
+      "sport_slug": "skilanglauf",
+      "sender": "Eurosport",
+      "sender_slug": "eurosport",
+      "time": "09:50",
+      "iso_time": "2027-01-01T09:50:00+01:00",
+      "link": "https://play.hbomax.com/sport/776ce63f-0c60-51f4-8431-a03a9c072c26?utm_source=wbd_eurosport_web&utm_campaign=sportsEditorial-program-redirection&utm_medium=owned&utm_content=programsByDate_Program_url",
+      "slug": "les-rousses-klassik-sprint",
+      "related_events": []
+    },
+    {
+      "title": "Les Rousses | Klassik-Sprint",
+      "subtitle": "Tour de Ski",
+      "sport": "Skilanglauf",
+      "sport_slug": "skilanglauf",
+      "sender": "Eurosport",
+      "sender_slug": "eurosport",
+      "time": "09:54",
+      "iso_time": "2027-01-01T09:54:00+01:00",
+      "link": "https://play.hbomax.com/sport/a5ed528d-6910-577b-b697-c2e37e57463c?utm_source=wbd_eurosport_web&utm_campaign=sportsEditorial-program-redirection&utm_medium=owned&utm_content=programsByDate_Program_url",
+      "slug": "les-rousses-klassik-sprint",
+      "related_events": []
+    },
+    {
+      "title": "The Ocean Race",
+      "subtitle": "Magazin",
+      "sport": "Segeln",
+      "sport_slug": "segeln",
+      "sender": "Eurosport",
+      "sender_slug": "eurosport",
+      "time": "10:16",
+      "iso_time": "2027-01-01T10:16:27+01:00",
+      "link": "https://play.hbomax.com/sports?utm_campaign=sportsEditorial-program-redirection&utm_source=wbd_eurosport_web&utm_medium=owned&utm_content=programsByDate_Program_url",
+      "slug": "the-ocean-race",
+      "related_events": []
+    },
+    {
+      "title": "Australian Open | Best Of",
+      "subtitle": "Highlights | Deutscher Kommentar",
+      "sport": "Tennis",
+      "sport_slug": "tennis",
+      "sender": "Eurosport",
+      "sender_slug": "eurosport",
+      "time": "11:15",
+      "iso_time": "2027-01-01T11:15:46+01:00",
+      "link": "https://play.hbomax.com/sports?utm_campaign=sportsEditorial-program-redirection&utm_source=wbd_eurosport_web&utm_medium=owned&utm_content=programsByDate_Program_url",
+      "slug": "australian-open-best-of",
+      "related_events": []
+    },
+    {
+      "title": "Bormio | Abfahrt",
+      "subtitle": "Weltcup | Männer",
+      "sport": "Ski Alpin",
+      "sport_slug": "ski-alpin",
+      "sender": "Eurosport",
+      "sender_slug": "eurosport",
+      "time": "11:49",
+      "iso_time": "2027-01-01T11:49:00+01:00",
+      "link": "https://play.hbomax.com/sport/1e34ee13-8ac9-5dac-abc2-dceafe9adbcd?utm_source=wbd_eurosport_web&utm_campaign=sportsEditorial-program-redirection&utm_medium=owned&utm_content=programsByDate_Program_url",
+      "slug": "bormio-abfahrt",
+      "related_events": [
+        {
+          "title": "Bormio | Super-G",
+          "time": "13:04",
+          "sender": "Eurosport",
+          "slug": "bormio-super-g"
+        }
+      ]
+    },
+    {
+      "title": "Diegem | Frauen",
+      "subtitle": "Superprestige",
+      "sport": "Cyclocross",
+      "sport_slug": "cyclocross",
+      "sender": "Eurosport",
+      "sender_slug": "eurosport",
+      "time": "12:12",
+      "iso_time": "2027-01-01T12:12:44+01:00",
+      "link": "https://play.hbomax.com/sports?utm_campaign=sportsEditorial-program-redirection&utm_source=wbd_eurosport_web&utm_medium=owned&utm_content=programsByDate_Program_url",
+      "slug": "diegem-frauen",
+      "related_events": [
+        {
+          "title": "Diegem | Männer",
+          "time": "13:00",
+          "sender": "Eurosport",
+          "slug": "diegem-manner"
+        },
+        {
+          "title": "Baal | Frauen Elite",
+          "time": "13:42",
+          "sender": "Eurosport",
+          "slug": "baal-frauen-elite"
+        },
+        {
+          "title": "Baal | Frauen Elite",
+          "time": "13:42",
+          "sender": "Eurosport",
+          "slug": "baal-frauen-elite"
+        }
+      ]
+    },
+    {
+      "title": "Diegem | Männer",
+      "subtitle": "Superprestige",
+      "sport": "Cyclocross",
+      "sport_slug": "cyclocross",
+      "sender": "Eurosport",
+      "sender_slug": "eurosport",
+      "time": "13:00",
+      "iso_time": "2027-01-01T13:00:27+01:00",
+      "link": "https://play.hbomax.com/sports?utm_campaign=sportsEditorial-program-redirection&utm_source=wbd_eurosport_web&utm_medium=owned&utm_content=programsByDate_Program_url",
+      "slug": "diegem-manner",
+      "related_events": [
+        {
+          "title": "Diegem | Frauen",
+          "time": "12:12",
+          "sender": "Eurosport",
+          "slug": "diegem-frauen"
+        },
+        {
+          "title": "Baal | Frauen Elite",
+          "time": "13:42",
+          "sender": "Eurosport",
+          "slug": "baal-frauen-elite"
+        },
+        {
+          "title": "Baal | Frauen Elite",
+          "time": "13:42",
+          "sender": "Eurosport",
+          "slug": "baal-frauen-elite"
+        }
+      ]
+    },
+    {
+      "title": "Bormio | Super-G",
+      "subtitle": "Weltcup | Männer",
+      "sport": "Ski Alpin",
+      "sport_slug": "ski-alpin",
+      "sender": "Eurosport",
+      "sender_slug": "eurosport",
+      "time": "13:04",
+      "iso_time": "2027-01-01T13:04:23+01:00",
+      "link": "https://play.hbomax.com/sport/914e5f48-efce-5800-8a52-1797545f68b0?utm_source=wbd_eurosport_web&utm_campaign=sportsEditorial-program-redirection&utm_medium=owned&utm_content=programsByDate_Program_url",
+      "slug": "bormio-super-g",
+      "related_events": [
+        {
+          "title": "Bormio | Abfahrt",
+          "time": "11:49",
+          "sender": "Eurosport",
+          "slug": "bormio-abfahrt"
+        }
+      ]
+    },
+    {
+      "title": "Baal | Frauen Elite",
+      "subtitle": "X2O Badkamers Trofee | 6. Station",
+      "sport": "Cyclocross",
+      "sport_slug": "cyclocross",
+      "sender": "Eurosport",
+      "sender_slug": "eurosport",
+      "time": "13:42",
+      "iso_time": "2027-01-01T13:42:00+01:00",
+      "link": "https://play.hbomax.com/sport/1aed88a3-fd56-5fe7-896b-154e6b151eed?utm_source=wbd_eurosport_web&utm_campaign=sportsEditorial-program-redirection&utm_medium=owned&utm_content=programsByDate_Program_url",
+      "slug": "baal-frauen-elite",
+      "related_events": [
+        {
+          "title": "Diegem | Frauen",
+          "time": "12:12",
+          "sender": "Eurosport",
+          "slug": "diegem-frauen"
+        },
+        {
+          "title": "Diegem | Männer",
+          "time": "13:00",
+          "sender": "Eurosport",
+          "slug": "diegem-manner"
+        },
+        {
+          "title": "Baal | Männer Elite",
+          "time": "14:57",
+          "sender": "Eurosport",
+          "slug": "baal-manner-elite"
+        }
+      ]
+    },
+    {
+      "title": "Baal | Frauen Elite",
+      "subtitle": "X2O Badkamers Trofee | 6. Station",
+      "sport": "Cyclocross",
+      "sport_slug": "cyclocross",
+      "sender": "Eurosport",
+      "sender_slug": "eurosport",
+      "time": "13:42",
+      "iso_time": "2027-01-01T13:42:00+01:00",
+      "link": "https://play.hbomax.com/sport/ce123c4b-b765-5b1b-bb67-e5b90ce2acad?utm_source=wbd_eurosport_web&utm_campaign=sportsEditorial-program-redirection&utm_medium=owned&utm_content=programsByDate_Program_url",
+      "slug": "baal-frauen-elite",
+      "related_events": [
+        {
+          "title": "Diegem | Frauen",
+          "time": "12:12",
+          "sender": "Eurosport",
+          "slug": "diegem-frauen"
+        },
+        {
+          "title": "Diegem | Männer",
+          "time": "13:00",
+          "sender": "Eurosport",
+          "slug": "diegem-manner"
+        },
+        {
+          "title": "Baal | Männer Elite",
+          "time": "14:57",
+          "sender": "Eurosport",
+          "slug": "baal-manner-elite"
+        }
+      ]
+    },
+    {
+      "title": "Garmisch-Partenkirchen | Silvesterspringen",
+      "subtitle": "Vierschanzentournee | Frauen | HS 142",
+      "sport": "Skispringen",
+      "sport_slug": "skispringen",
+      "sender": "Eurosport",
+      "sender_slug": "eurosport",
+      "time": "14:03",
+      "iso_time": "2027-01-01T14:03:54+01:00",
+      "link": "https://play.hbomax.com/sport/0657bcbb-59de-567d-a9f2-20fda8707882?utm_source=wbd_eurosport_web&utm_campaign=sportsEditorial-program-redirection&utm_medium=owned&utm_content=programsByDate_Program_url",
+      "slug": "garmisch-partenkirchen-silvesterspringen",
+      "related_events": [
+        {
+          "title": "Garmisch-Partenkirchen | Qualifikation",
+          "time": "15:03",
+          "sender": "Eurosport",
+          "slug": "garmisch-partenkirchen-qualifikation"
+        },
+        {
+          "title": "Garmisch-Partenkirchen | Neujahrsspringen",
+          "time": "16:00",
+          "sender": "Eurosport",
+          "slug": "garmisch-partenkirchen-neujahrsspringen"
+        },
+        {
+          "title": "Garmisch-Partenkirchen | Neujahrsspringen",
+          "time": "16:04",
+          "sender": "Eurosport",
+          "slug": "garmisch-partenkirchen-neujahrsspringen"
+        }
+      ]
+    },
+    {
+      "title": "The Cycling Show | Visma-Lease a Bike",
+      "subtitle": "Radsport-Magazin | Saison 2026 | Folge 10",
+      "sport": "Radsport",
+      "sport_slug": "radsport",
+      "sender": "Eurosport",
+      "sender_slug": "eurosport",
+      "time": "14:44",
+      "iso_time": "2027-01-01T14:44:36+01:00",
+      "link": "https://play.hbomax.com/sports?utm_campaign=sportsEditorial-program-redirection&utm_source=wbd_eurosport_web&utm_medium=owned&utm_content=programsByDate_Program_url",
+      "slug": "the-cycling-show-visma-lease-a-bike",
+      "related_events": [
+        {
+          "title": "Anatomy of a G.O.A.T",
+          "time": "16:15",
+          "sender": "Eurosport",
+          "slug": "anatomy-of-a-g-o-a-t"
+        }
+      ]
+    },
+    {
+      "title": "Baal | Männer Elite",
+      "subtitle": "X2O Badkamers Trofee | 6. Station",
+      "sport": "Cyclocross",
+      "sport_slug": "cyclocross",
+      "sender": "Eurosport",
+      "sender_slug": "eurosport",
+      "time": "14:57",
+      "iso_time": "2027-01-01T14:57:00+01:00",
+      "link": "https://play.hbomax.com/sport/831fba60-0414-5b1b-b79c-53c9b12e0460?utm_source=wbd_eurosport_web&utm_campaign=sportsEditorial-program-redirection&utm_medium=owned&utm_content=programsByDate_Program_url",
+      "slug": "baal-manner-elite",
+      "related_events": [
+        {
+          "title": "Diegem | Frauen",
+          "time": "12:12",
+          "sender": "Eurosport",
+          "slug": "diegem-frauen"
+        },
+        {
+          "title": "Diegem | Männer",
+          "time": "13:00",
+          "sender": "Eurosport",
+          "slug": "diegem-manner"
+        },
+        {
+          "title": "Baal | Frauen Elite",
+          "time": "13:42",
+          "sender": "Eurosport",
+          "slug": "baal-frauen-elite"
+        }
+      ]
+    },
+    {
+      "title": "Baal | Männer Elite",
+      "subtitle": "X2O Badkamers Trofee | 6. Station",
+      "sport": "Cyclocross",
+      "sport_slug": "cyclocross",
+      "sender": "Eurosport",
+      "sender_slug": "eurosport",
+      "time": "14:57",
+      "iso_time": "2027-01-01T14:57:00+01:00",
+      "link": "https://play.hbomax.com/sport/6753c158-308f-55bd-94ab-522a6ba37ccd?utm_source=wbd_eurosport_web&utm_campaign=sportsEditorial-program-redirection&utm_medium=owned&utm_content=programsByDate_Program_url",
+      "slug": "baal-manner-elite",
+      "related_events": [
+        {
+          "title": "Diegem | Frauen",
+          "time": "12:12",
+          "sender": "Eurosport",
+          "slug": "diegem-frauen"
+        },
+        {
+          "title": "Diegem | Männer",
+          "time": "13:00",
+          "sender": "Eurosport",
+          "slug": "diegem-manner"
+        },
+        {
+          "title": "Baal | Frauen Elite",
+          "time": "13:42",
+          "sender": "Eurosport",
+          "slug": "baal-frauen-elite"
+        }
+      ]
+    },
+    {
+      "title": "Garmisch-Partenkirchen | Qualifikation",
+      "subtitle": "Vierschanzentournee | Männer | HS 142",
+      "sport": "Skispringen",
+      "sport_slug": "skispringen",
+      "sender": "Eurosport",
+      "sender_slug": "eurosport",
+      "time": "15:03",
+      "iso_time": "2027-01-01T15:03:45+01:00",
+      "link": "https://play.hbomax.com/sport/b28f9645-8b01-5ece-84a5-363eb6973990?utm_source=wbd_eurosport_web&utm_campaign=sportsEditorial-program-redirection&utm_medium=owned&utm_content=programsByDate_Program_url",
+      "slug": "garmisch-partenkirchen-qualifikation",
+      "related_events": [
+        {
+          "title": "Garmisch-Partenkirchen | Silvesterspringen",
+          "time": "14:03",
+          "sender": "Eurosport",
+          "slug": "garmisch-partenkirchen-silvesterspringen"
+        },
+        {
+          "title": "Garmisch-Partenkirchen | Neujahrsspringen",
+          "time": "16:00",
+          "sender": "Eurosport",
+          "slug": "garmisch-partenkirchen-neujahrsspringen"
+        },
+        {
+          "title": "Garmisch-Partenkirchen | Neujahrsspringen",
+          "time": "16:04",
+          "sender": "Eurosport",
+          "slug": "garmisch-partenkirchen-neujahrsspringen"
+        }
+      ]
+    },
+    {
+      "title": "Garmisch-Partenkirchen | Neujahrsspringen",
+      "subtitle": "Vierschanzentournee | Männer | HS 142",
+      "sport": "Skispringen",
+      "sport_slug": "skispringen",
+      "sender": "Eurosport",
+      "sender_slug": "eurosport",
+      "time": "16:00",
+      "iso_time": "2027-01-01T16:00:00+01:00",
+      "link": "https://play.hbomax.com/sport/130a56b3-6a39-5de0-8e9e-02d9feb4341c?utm_source=wbd_eurosport_web&utm_campaign=sportsEditorial-program-redirection&utm_medium=owned&utm_content=programsByDate_Program_url",
+      "slug": "garmisch-partenkirchen-neujahrsspringen",
+      "related_events": [
+        {
+          "title": "Garmisch-Partenkirchen | Silvesterspringen",
+          "time": "14:03",
+          "sender": "Eurosport",
+          "slug": "garmisch-partenkirchen-silvesterspringen"
+        },
+        {
+          "title": "Garmisch-Partenkirchen | Qualifikation",
+          "time": "15:03",
+          "sender": "Eurosport",
+          "slug": "garmisch-partenkirchen-qualifikation"
+        }
+      ]
+    },
+    {
+      "title": "Garmisch-Partenkirchen | Neujahrsspringen",
+      "subtitle": "Vierschanzentournee | Männer | HS 142",
+      "sport": "Skispringen",
+      "sport_slug": "skispringen",
+      "sender": "Eurosport",
+      "sender_slug": "eurosport",
+      "time": "16:04",
+      "iso_time": "2027-01-01T16:04:00+01:00",
+      "link": "https://play.hbomax.com/sport/7a8f513f-5e9b-5de5-bd53-00451cfb8163?utm_source=wbd_eurosport_web&utm_campaign=sportsEditorial-program-redirection&utm_medium=owned&utm_content=programsByDate_Program_url",
+      "slug": "garmisch-partenkirchen-neujahrsspringen",
+      "related_events": [
+        {
+          "title": "Garmisch-Partenkirchen | Silvesterspringen",
+          "time": "14:03",
+          "sender": "Eurosport",
+          "slug": "garmisch-partenkirchen-silvesterspringen"
+        },
+        {
+          "title": "Garmisch-Partenkirchen | Qualifikation",
+          "time": "15:03",
+          "sender": "Eurosport",
+          "slug": "garmisch-partenkirchen-qualifikation"
+        }
+      ]
+    },
+    {
+      "title": "Anatomy of a G.O.A.T",
+      "subtitle": "Radsport-Dokumentation | 2026",
+      "sport": "Radsport",
+      "sport_slug": "radsport",
+      "sender": "Eurosport",
+      "sender_slug": "eurosport",
+      "time": "16:15",
+      "iso_time": "2027-01-01T16:15:00+01:00",
+      "link": "https://play.hbomax.com/sports?utm_campaign=sportsEditorial-program-redirection&utm_source=wbd_eurosport_web&utm_medium=owned&utm_content=programsByDate_Program_url",
+      "slug": "anatomy-of-a-g-o-a-t",
+      "related_events": [
+        {
+          "title": "The Cycling Show | Visma-Lease a Bike",
+          "time": "14:44",
+          "sender": "Eurosport",
+          "slug": "the-cycling-show-visma-lease-a-bike"
+        }
+      ]
+    },
+    {
+      "title": "Skilanglauf",
+      "subtitle": "Tour de Ski",
+      "sport": "Skilanglauf",
+      "sport_slug": "skilanglauf",
+      "sender": "Eurosport",
+      "sender_slug": "eurosport",
+      "time": "17:14",
+      "iso_time": "2027-01-01T17:14:45+01:00",
+      "link": "https://play.hbomax.com/sports?utm_campaign=sportsEditorial-program-redirection&utm_source=wbd_eurosport_web&utm_medium=owned&utm_content=programsByDate_Program_url",
+      "slug": "skilanglauf",
+      "related_events": [
+        {
+          "title": "Les Rousses | Klassik-Sprint",
+          "time": "18:49",
+          "sender": "Eurosport",
+          "slug": "les-rousses-klassik-sprint"
+        }
+      ]
+    },
+    {
+      "title": "Bormio | Abfahrt",
+      "subtitle": "Weltcup | Männer",
+      "sport": "Ski Alpin",
+      "sport_slug": "ski-alpin",
+      "sender": "Eurosport",
+      "sender_slug": "eurosport",
+      "time": "18:14",
+      "iso_time": "2027-01-01T18:14:53+01:00",
+      "link": "https://play.hbomax.com/sport/d8fc9028-437b-59a7-ad9b-b7b0cbfeae55?utm_source=wbd_eurosport_web&utm_campaign=sportsEditorial-program-redirection&utm_medium=owned&utm_content=programsByDate_Program_url",
+      "slug": "bormio-abfahrt",
+      "related_events": [
+        {
+          "title": "Gosau | Slalom | 2. Lauf",
+          "time": "19:15",
+          "sender": "Eurosport",
+          "slug": "gosau-slalom-2-lauf"
+        }
+      ]
+    },
+    {
+      "title": "Les Rousses | Klassik-Sprint",
+      "subtitle": "Tour de Ski",
+      "sport": "Skilanglauf",
+      "sport_slug": "skilanglauf",
+      "sender": "Eurosport",
+      "sender_slug": "eurosport",
+      "time": "18:49",
+      "iso_time": "2027-01-01T18:49:00+01:00",
+      "link": "https://play.hbomax.com/sports?utm_campaign=sportsEditorial-program-redirection&utm_source=wbd_eurosport_web&utm_medium=owned&utm_content=programsByDate_Program_url",
+      "slug": "les-rousses-klassik-sprint",
+      "related_events": [
+        {
+          "title": "Skilanglauf",
+          "time": "17:14",
+          "sender": "Eurosport",
+          "slug": "skilanglauf"
+        },
+        {
+          "title": "Skilanglauf",
+          "time": "21:00",
+          "sender": "Eurosport",
+          "slug": "skilanglauf"
+        }
+      ]
+    },
+    {
+      "title": "Gosau | Slalom | 2. Lauf",
+      "subtitle": "Weltcup | Frauen",
+      "sport": "Ski Alpin",
+      "sport_slug": "ski-alpin",
+      "sender": "Eurosport",
+      "sender_slug": "eurosport",
+      "time": "19:15",
+      "iso_time": "2027-01-01T19:15:00+01:00",
+      "link": "https://play.hbomax.com/sport/b4bf576b-b8bb-5ab9-8997-c002f9864ef7?utm_source=wbd_eurosport_web&utm_campaign=sportsEditorial-program-redirection&utm_medium=owned&utm_content=programsByDate_Program_url",
+      "slug": "gosau-slalom-2-lauf",
+      "related_events": [
+        {
+          "title": "Bormio | Abfahrt",
+          "time": "18:14",
+          "sender": "Eurosport",
+          "slug": "bormio-abfahrt"
+        }
+      ]
+    },
+    {
+      "title": "Scottish Open | Finale",
+      "subtitle": "Zhou Y. - Wu Y. | 2. Session | Edinburgh | Home Nations Series",
+      "sport": "Snooker",
+      "sport_slug": "snooker",
+      "sender": "Eurosport",
+      "sender_slug": "eurosport",
+      "time": "20:00",
+      "iso_time": "2027-01-01T20:00:00+01:00",
+      "link": "https://play.hbomax.com/sport/e472d313-15d1-5928-9841-8a2c2be396d5?utm_source=wbd_eurosport_web&utm_campaign=sportsEditorial-program-redirection&utm_medium=owned&utm_content=programsByDate_Program_url",
+      "slug": "scottish-open-finale",
+      "related_events": []
+    },
+    {
+      "title": "Garmisch-Partenkirchen",
+      "subtitle": "Vierschanzentournee | Männer | HS 142",
+      "sport": "Skispringen",
+      "sport_slug": "skispringen",
+      "sender": "Eurosport",
+      "sender_slug": "eurosport",
+      "time": "20:00",
+      "iso_time": "2027-01-01T20:00:00+01:00",
+      "link": "https://play.hbomax.com/sports?utm_campaign=sportsEditorial-program-redirection&utm_source=wbd_eurosport_web&utm_medium=owned&utm_content=programsByDate_Program_url",
+      "slug": "garmisch-partenkirchen",
+      "related_events": []
+    },
+    {
+      "title": "Skilanglauf",
+      "subtitle": "Tour de Ski",
+      "sport": "Skilanglauf",
+      "sport_slug": "skilanglauf",
+      "sender": "Eurosport",
+      "sender_slug": "eurosport",
+      "time": "21:00",
+      "iso_time": "2027-01-01T21:00:00+01:00",
+      "link": "https://play.hbomax.com/sports?utm_campaign=sportsEditorial-program-redirection&utm_source=wbd_eurosport_web&utm_medium=owned&utm_content=programsByDate_Program_url",
+      "slug": "skilanglauf",
+      "related_events": [
+        {
+          "title": "Les Rousses | Klassik-Sprint",
+          "time": "18:49",
+          "sender": "Eurosport",
+          "slug": "les-rousses-klassik-sprint"
+        },
+        {
+          "title": "Les Rousses | Klassik-Sprint",
+          "time": "23:00",
+          "sender": "Eurosport",
+          "slug": "les-rousses-klassik-sprint"
+        }
+      ]
+    },
+    {
+      "title": "Cyclocross",
+      "subtitle": "X2O Badkamers Trofee",
+      "sport": "Cyclocross",
+      "sport_slug": "cyclocross",
+      "sender": "Eurosport",
+      "sender_slug": "eurosport",
+      "time": "22:00",
+      "iso_time": "2027-01-01T22:00:00+01:00",
+      "link": "https://play.hbomax.com/sports?utm_campaign=sportsEditorial-program-redirection&utm_source=wbd_eurosport_web&utm_medium=owned&utm_content=programsByDate_Program_url",
+      "slug": "cyclocross",
+      "related_events": [
+        {
+          "title": "Baal | Männer",
+          "time": "23:00",
+          "sender": "Eurosport",
+          "slug": "baal-manner"
+        }
+      ]
+    },
+    {
+      "title": "Garmisch-Partenkirchen",
+      "subtitle": "Vierschanzentournee | Männer | HS 142",
+      "sport": "Skispringen",
+      "sport_slug": "skispringen",
+      "sender": "Eurosport",
+      "sender_slug": "eurosport",
+      "time": "22:00",
+      "iso_time": "2027-01-01T22:00:00+01:00",
+      "link": "https://play.hbomax.com/sports?utm_campaign=sportsEditorial-program-redirection&utm_source=wbd_eurosport_web&utm_medium=owned&utm_content=programsByDate_Program_url",
+      "slug": "garmisch-partenkirchen",
+      "related_events": [
+        {
+          "title": "Skispringen",
+          "time": "00:00",
+          "sender": "Eurosport",
+          "slug": "skispringen"
+        }
+      ]
+    },
+    {
+      "title": "Les Rousses | Klassik-Sprint",
+      "subtitle": "Tour de Ski",
+      "sport": "Skilanglauf",
+      "sport_slug": "skilanglauf",
+      "sender": "Eurosport",
+      "sender_slug": "eurosport",
+      "time": "23:00",
+      "iso_time": "2027-01-01T23:00:00+01:00",
+      "link": "https://play.hbomax.com/sports?utm_campaign=sportsEditorial-program-redirection&utm_source=wbd_eurosport_web&utm_medium=owned&utm_content=programsByDate_Program_url",
+      "slug": "les-rousses-klassik-sprint",
+      "related_events": [
+        {
+          "title": "Skilanglauf",
+          "time": "21:00",
+          "sender": "Eurosport",
+          "slug": "skilanglauf"
+        }
+      ]
+    },
+    {
+      "title": "Baal | Männer",
+      "subtitle": "X2O Badkamers Trofee",
+      "sport": "Cyclocross",
+      "sport_slug": "cyclocross",
+      "sender": "Eurosport",
+      "sender_slug": "eurosport",
+      "time": "23:00",
+      "iso_time": "2027-01-01T23:00:00+01:00",
+      "link": "https://play.hbomax.com/sports?utm_campaign=sportsEditorial-program-redirection&utm_source=wbd_eurosport_web&utm_medium=owned&utm_content=programsByDate_Program_url",
+      "slug": "baal-manner",
+      "related_events": [
+        {
+          "title": "Cyclocross",
+          "time": "22:00",
+          "sender": "Eurosport",
+          "slug": "cyclocross"
+        }
+      ]
+    },
+    {
+      "title": "Skispringen",
+      "subtitle": "Vierschanzentournee | Männer | HS 142",
+      "sport": "Skispringen",
+      "sport_slug": "skispringen",
+      "sender": "Eurosport",
+      "sender_slug": "eurosport",
+      "time": "00:00",
+      "iso_time": "2027-01-02T00:00:00+01:00",
+      "link": "https://play.hbomax.com/sports?utm_campaign=sportsEditorial-program-redirection&utm_source=wbd_eurosport_web&utm_medium=owned&utm_content=programsByDate_Program_url",
+      "slug": "skispringen",
+      "related_events": [
+        {
+          "title": "Garmisch-Partenkirchen",
+          "time": "22:00",
+          "sender": "Eurosport",
+          "slug": "garmisch-partenkirchen"
+        }
+      ]
+    },
+    {
+      "title": "Australian Open | Best Of",
+      "subtitle": "Highlights | Deutscher Kommentar",
+      "sport": "Tennis",
+      "sport_slug": "tennis",
+      "sender": "Eurosport",
+      "sender_slug": "eurosport",
+      "time": "00:00",
+      "iso_time": "2027-01-02T00:00:00+01:00",
+      "link": "https://play.hbomax.com/sports?utm_campaign=sportsEditorial-program-redirection&utm_source=wbd_eurosport_web&utm_medium=owned&utm_content=programsByDate_Program_url",
+      "slug": "australian-open-best-of",
+      "related_events": []
+    },
+    {
+      "title": "Scottish Open | Finale",
+      "subtitle": "Zhou Y. - Wu Y. | 2. Session | Edinburgh | Home Nations Series",
+      "sport": "Snooker",
+      "sport_slug": "snooker",
+      "sender": "Eurosport",
+      "sender_slug": "eurosport",
+      "time": "01:00",
+      "iso_time": "2027-01-02T01:00:00+01:00",
+      "link": "https://play.hbomax.com/sport/d9da1a17-91a6-5e3f-a5f6-bdd94e5baa65?utm_source=wbd_eurosport_web&utm_campaign=sportsEditorial-program-redirection&utm_medium=owned&utm_content=programsByDate_Program_url",
+      "slug": "scottish-open-finale",
+      "related_events": []
+    },
+    {
+      "title": "Les Rousses | Klassik-Sprint",
+      "subtitle": "Tour de Ski",
+      "sport": "Skilanglauf",
+      "sport_slug": "skilanglauf",
+      "sender": "Eurosport",
+      "sender_slug": "eurosport",
+      "time": "01:00",
+      "iso_time": "2027-01-02T01:00:00+01:00",
+      "link": "https://play.hbomax.com/sports?utm_campaign=sportsEditorial-program-redirection&utm_source=wbd_eurosport_web&utm_medium=owned&utm_content=programsByDate_Program_url",
+      "slug": "les-rousses-klassik-sprint",
+      "related_events": []
+    }
+  ]
+}
